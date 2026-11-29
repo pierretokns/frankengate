@@ -1,7 +1,7 @@
 {
   "brand": "FrankenGate",
   "source": "https://getbifrost.ai/datasheet",
-  "retrieved_at": "2026-11-28T11:58:56Z",
+  "retrieved_at": "2026-11-29T12:10:28Z",
   "models": {
     "abliteration/abliterated-model": {
       "base_model": "abliterated-model",
