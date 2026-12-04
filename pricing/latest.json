@@ -1,7 +1,7 @@
 {
   "brand": "FrankenGate",
   "source": "https://getbifrost.ai/datasheet",
-  "retrieved_at": "2026-12-03T02:38:19Z",
+  "retrieved_at": "2026-12-04T04:32:24Z",
   "models": {
     "abliteration/abliterated-model": {
       "base_model": "abliterated-model",
@@ -5796,7 +5796,8 @@
     },
     "azure/Cohere-Embed-V5-Fast": {
       "base_model": "embed-v5-fast",
-      "deprecation_date": "2027-01-23",
+      "deprecation_date": "2027-08-10",
+      "deprecation_source": "https://management.azure.com/subscriptions/{subscriptionId}/providers/Microsoft.CognitiveServices/locations/eastus/models?api-version=2024-10-01",
       "input_cost_per_image_token": 4e-7,
       "input_cost_per_token": 8e-8,
       "max_input_tokens": 128000,
@@ -5817,7 +5818,8 @@
     },
     "azure/Cohere-Embed-V5-Pro": {
       "base_model": "embed-v5-pro",
-      "deprecation_date": "2027-01-23",
+      "deprecation_date": "2027-08-10",
+      "deprecation_source": "https://management.azure.com/subscriptions/{subscriptionId}/providers/Microsoft.CognitiveServices/locations/eastus/models?api-version=2024-10-01",
       "input_cost_per_image_token": 4e-7,
       "input_cost_per_token": 1.2e-7,
       "max_input_tokens": 128000,
@@ -5848,7 +5850,7 @@
       "output_cost_per_token": 0.0000032,
       "provider": "azure",
       "source": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'",
-      "successor_model": "coherelabs-command-a-plus-05-2026-fp81",
+      "successor_model": "coherelabs-command-a-plus-05-2026-fp8",
       "supports_function_calling": true,
       "supports_pdf_input": false,
       "supports_reasoning": true,
@@ -5884,8 +5886,8 @@
     },
     "azure/Cohere-parse-v5": {
       "base_model": "parse-v5",
-      "deprecation_date": "2026-12-15",
-      "deprecation_source": "https://learn.microsoft.com/en-us/azure/foundry/concepts/model-lifecycle-retirement",
+      "deprecation_date": "2027-01-15",
+      "deprecation_source": "https://management.azure.com/subscriptions/{subscriptionId}/providers/Microsoft.CognitiveServices/locations/eastus/models?api-version=2024-10-01",
       "mode": "ocr",
       "ocr_cost_per_page": 0.0015,
       "provider": "azure",
@@ -5989,10 +5991,9 @@
     "azure/DeepSeek-V4-Flash-0731": {
       "base_model": "DeepSeek-V4-Flash-0731",
       "cache_read_input_token_cost": 1.4e-8,
-      "deprecation_date": "2026-12-03",
-      "deprecation_source": "https://learn.microsoft.com/en-us/azure/foundry/concepts/model-lifecycle-retirement",
+      "deprecation_date": "2027-03-06",
+      "deprecation_source": "https://management.azure.com/subscriptions/{subscriptionId}/providers/Microsoft.CognitiveServices/locations/eastus/models?api-version=2024-10-01",
       "input_cost_per_token": 4.4e-7,
-      "is_deprecated": true,
       "max_input_tokens": 1000000,
       "max_output_tokens": 1048576,
       "mode": "chat",
@@ -7974,8 +7975,8 @@
       "cache_creation_input_token_cost": 0.00000375,
       "cache_creation_input_token_cost_above_1hr": 0.000006,
       "cache_read_input_token_cost": 3e-7,
-      "deprecation_date": "2026-11-30",
-      "deprecation_source": "https://learn.microsoft.com/en-us/azure/foundry/concepts/model-lifecycle-retirement",
+      "deprecation_date": "2026-12-01",
+      "deprecation_source": "https://management.azure.com/subscriptions/{subscriptionId}/providers/Microsoft.CognitiveServices/locations/eastus/models?api-version=2024-10-01",
       "input_cost_per_token": 0.000003,
       "is_deprecated": true,
       "max_input_tokens": 200000,
@@ -8144,8 +8145,8 @@
     },
     "azure/cohere-command-a": {
       "base_model": "command-a",
-      "deprecation_date": "2027-02-15",
-      "deprecation_source": "https://learn.microsoft.com/en-us/azure/foundry/concepts/model-lifecycle-retirement",
+      "deprecation_date": "2027-02-16",
+      "deprecation_source": "https://management.azure.com/subscriptions/{subscriptionId}/providers/Microsoft.CognitiveServices/locations/eastus/models?api-version=2024-10-01",
       "input_cost_per_token": 0.0000024999999999999998,
       "max_input_tokens": 131072,
       "max_output_tokens": 8182,
@@ -8153,7 +8154,7 @@
       "output_cost_per_token": 0.000009999999999999999,
       "provider": "azure",
       "source": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'",
-      "successor_model": "coherelabs-command-a-plus-05-2026-fp81",
+      "successor_model": "coherelabs-command-a-plus-05-2026-fp8",
       "supports_function_calling": true,
       "supports_pdf_input": false,
       "supports_tool_choice": true
@@ -10606,6 +10607,51 @@
       "supports_vision": true,
       "supports_web_search": true,
       "supports_xhigh_reasoning_effort": true
+    },
+    "azure/eu/grok-4-1-fast-non-reasoning": {
+      "base_model": "grok-4-1-fast-non",
+      "deprecation_date": "2027-05-19",
+      "deprecation_source": "https://learn.microsoft.com/en-us/azure/foundry/concepts/model-lifecycle-retirement",
+      "input_cost_per_token": 2.2e-7,
+      "max_input_tokens": 128000,
+      "max_output_tokens": 128000,
+      "mode": "chat",
+      "output_cost_per_token": 5.5e-7,
+      "provider": "azure",
+      "source": "https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20'Azure%20Grok%20Models'%20and%20armRegionName%20eq%20'eastus2'",
+      "successor_model": "azure_ai/grok-4.7",
+      "supports_function_calling": true,
+      "supports_pdf_input": false,
+      "supports_response_schema": true,
+      "supports_tool_choice": true,
+      "supports_web_search": true,
+      "token_count_framing": 161,
+      "token_count_responses_framing": 167,
+      "token_count_responses_tool_framing": 183,
+      "token_count_tool_framing": 314
+    },
+    "azure/eu/grok-4-1-fast-reasoning": {
+      "base_model": "grok-4-1-fast",
+      "deprecation_date": "2027-05-19",
+      "deprecation_source": "https://learn.microsoft.com/en-us/azure/foundry/concepts/model-lifecycle-retirement",
+      "input_cost_per_token": 2.2e-7,
+      "max_input_tokens": 128000,
+      "max_output_tokens": 128000,
+      "mode": "chat",
+      "output_cost_per_token": 5.5e-7,
+      "provider": "azure",
+      "source": "https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20'Azure%20Grok%20Models'%20and%20armRegionName%20eq%20'eastus2'",
+      "successor_model": "azure_ai/grok-4.7",
+      "supports_function_calling": true,
+      "supports_pdf_input": false,
+      "supports_reasoning": true,
+      "supports_response_schema": true,
+      "supports_tool_choice": true,
+      "supports_web_search": true,
+      "token_count_framing": 149,
+      "token_count_responses_framing": 145,
+      "token_count_responses_tool_framing": 100,
+      "token_count_tool_framing": 302
     },
     "azure/eu/o1": {
       "base_model": "o1",
@@ -15417,7 +15463,7 @@
       "web_search_cost_per_request": 0.01
     },
     "azure/gpt-astra-latest": {
-      "alias_of": "azure/gpt-6-astra",
+      "alias_of": "azure/gpt-6.2-astra",
       "base_model": "gpt-astra"
     },
     "azure/gpt-audio": {
@@ -16549,7 +16595,7 @@
       "supports_audio_input": true
     },
     "azure/gpt-sol-latest": {
-      "alias_of": "azure/gpt-6.1-sol",
+      "alias_of": "azure/gpt-6.2-sol",
       "base_model": "gpt-sol"
     },
     "azure/gpt-terra-latest": {
@@ -18087,7 +18133,7 @@
     "azure/us-gov/text-embedding-3-large": {
       "base_model": "us-gov/text-embedding-3-large",
       "input_cost_per_token": 1.63e-7,
-      "max_input_tokens": 8191,
+      "max_input_tokens": 8192,
       "mode": "embedding",
       "output_cost_per_token": 0,
       "provider": "azure"
@@ -18095,7 +18141,7 @@
     "azure/us-gov/text-embedding-3-small": {
       "base_model": "us-gov/text-embedding-3-small",
       "input_cost_per_token": 2.5e-8,
-      "max_input_tokens": 8191,
+      "max_input_tokens": 8192,
       "mode": "embedding",
       "output_cost_per_token": 0,
       "provider": "azure"
@@ -20581,6 +20627,51 @@
       "supports_reasoning": true,
       "supports_system_messages": true,
       "supports_tool_choice": true
+    },
+    "azure/us/grok-4-1-fast-non-reasoning": {
+      "base_model": "grok-4-1-fast-non",
+      "deprecation_date": "2027-05-19",
+      "deprecation_source": "https://learn.microsoft.com/en-us/azure/foundry/concepts/model-lifecycle-retirement",
+      "input_cost_per_token": 2.2e-7,
+      "max_input_tokens": 128000,
+      "max_output_tokens": 128000,
+      "mode": "chat",
+      "output_cost_per_token": 5.5e-7,
+      "provider": "azure",
+      "source": "https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20'Azure%20Grok%20Models'%20and%20armRegionName%20eq%20'eastus2'",
+      "successor_model": "azure_ai/grok-4.7",
+      "supports_function_calling": true,
+      "supports_pdf_input": false,
+      "supports_response_schema": true,
+      "supports_tool_choice": true,
+      "supports_web_search": true,
+      "token_count_framing": 161,
+      "token_count_responses_framing": 167,
+      "token_count_responses_tool_framing": 183,
+      "token_count_tool_framing": 314
+    },
+    "azure/us/grok-4-1-fast-reasoning": {
+      "base_model": "grok-4-1-fast",
+      "deprecation_date": "2027-05-19",
+      "deprecation_source": "https://learn.microsoft.com/en-us/azure/foundry/concepts/model-lifecycle-retirement",
+      "input_cost_per_token": 2.2e-7,
+      "max_input_tokens": 128000,
+      "max_output_tokens": 128000,
+      "mode": "chat",
+      "output_cost_per_token": 5.5e-7,
+      "provider": "azure",
+      "source": "https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20'Azure%20Grok%20Models'%20and%20armRegionName%20eq%20'eastus2'",
+      "successor_model": "azure_ai/grok-4.7",
+      "supports_function_calling": true,
+      "supports_pdf_input": false,
+      "supports_reasoning": true,
+      "supports_response_schema": true,
+      "supports_tool_choice": true,
+      "supports_web_search": true,
+      "token_count_framing": 149,
+      "token_count_responses_framing": 145,
+      "token_count_responses_tool_framing": 100,
+      "token_count_tool_framing": 302
     },
     "azure/us/o1": {
       "base_model": "o1",
@@ -31208,7 +31299,7 @@
       }
     },
     "bedrock/gpt-astra-latest": {
-      "alias_of": "global.openai.gpt-6-astra",
+      "alias_of": "global.openai.gpt-6.2-astra",
       "base_model": "gpt-astra"
     },
     "bedrock/gpt-luna-latest": {
@@ -31216,7 +31307,7 @@
       "base_model": "gpt-luna"
     },
     "bedrock/gpt-sol-latest": {
-      "alias_of": "global.openai.gpt-6.1-sol",
+      "alias_of": "global.openai.gpt-6.2-sol",
       "base_model": "gpt-sol"
     },
     "bedrock/gpt-terra-latest": {
@@ -53858,7 +53949,7 @@
       "use_openai_responses_path": true
     },
     "bedrock_mantle/gpt-astra-latest": {
-      "alias_of": "bedrock_mantle/openai.gpt-6-astra",
+      "alias_of": "bedrock_mantle/openai.gpt-6.2-astra",
       "base_model": "gpt-astra"
     },
     "bedrock_mantle/gpt-luna-latest": {
@@ -53866,7 +53957,7 @@
       "base_model": "gpt-luna"
     },
     "bedrock_mantle/gpt-sol-latest": {
-      "alias_of": "bedrock_mantle/openai.gpt-6.1-sol",
+      "alias_of": "bedrock_mantle/openai.gpt-6.2-sol",
       "base_model": "gpt-sol"
     },
     "bedrock_mantle/gpt-terra-latest": {
@@ -55133,18 +55224,18 @@
     },
     "bedrock_mantle/openai.gpt-5.6-sol": {
       "base_model": "gpt-5.6-sol",
-      "cache_creation_input_token_cost": 0.0000055,
-      "cache_creation_input_token_cost_above_272k_tokens": 0.000011,
-      "cache_read_input_token_cost": 4.4e-7,
-      "cache_read_input_token_cost_above_272k_tokens": 8.8e-7,
-      "input_cost_per_token": 0.0000044,
-      "input_cost_per_token_above_272k_tokens": 0.0000088,
+      "cache_creation_input_token_cost": 0.000006875,
+      "cache_creation_input_token_cost_above_272k_tokens": 0.00001375,
+      "cache_read_input_token_cost": 5.5e-7,
+      "cache_read_input_token_cost_above_272k_tokens": 0.0000011,
+      "input_cost_per_token": 0.0000055,
+      "input_cost_per_token_above_272k_tokens": 0.000011,
       "max_input_tokens": 922000,
       "max_output_tokens": 1050000,
       "max_tokens": 128000,
       "mode": "responses",
-      "output_cost_per_token": 0.000022,
-      "output_cost_per_token_above_272k_tokens": 0.000033,
+      "output_cost_per_token": 0.000033,
+      "output_cost_per_token_above_272k_tokens": 0.0000495,
       "provider": "bedrock_mantle",
       "search_context_cost_per_query": {
         "search_context_size_high": 0.012,
@@ -55412,11 +55503,12 @@
       "input_cost_per_token_above_272k_tokens": 0.000044,
       "max_input_tokens": 922000,
       "max_output_tokens": 128000,
+      "max_tokens": 128000,
       "mode": "responses",
       "output_cost_per_token": 0.00011,
       "output_cost_per_token_above_272k_tokens": 0.000165,
       "provider": "bedrock_mantle",
-      "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-cyber.html",
+      "source": "https://aws.amazon.com/bedrock/pricing/",
       "supported_endpoints": [
         "/v1/chat/completions",
         "/v1/responses"
@@ -55428,6 +55520,41 @@
       "supported_output_modalities": [
         "text"
       ],
+      "supported_regions": [
+        "us-east-1",
+        "us-east-2",
+        "us-west-1",
+        "us-west-2",
+        "ca-central-1",
+        "ca-west-1",
+        "eu-central-1",
+        "eu-central-2",
+        "eu-north-1",
+        "eu-south-1",
+        "eu-south-2",
+        "eu-west-1",
+        "eu-west-2",
+        "eu-west-3",
+        "ap-east-2",
+        "ap-northeast-1",
+        "ap-northeast-2",
+        "ap-northeast-3",
+        "ap-south-1",
+        "ap-south-2",
+        "ap-southeast-1",
+        "ap-southeast-2",
+        "ap-southeast-3",
+        "ap-southeast-4",
+        "ap-southeast-5",
+        "ap-southeast-6",
+        "ap-southeast-7",
+        "il-central-1",
+        "af-south-1",
+        "sa-east-1",
+        "mx-central-1"
+      ],
+      "supports_audio_input": false,
+      "supports_audio_output": false,
       "supports_function_calling": true,
       "supports_minimal_reasoning_effort": false,
       "supports_prompt_cache_breakpoint": true,
@@ -56215,11 +56342,12 @@
       "input_cost_per_token_above_272k_tokens": 2.2e-7,
       "max_input_tokens": 922000,
       "max_output_tokens": 128000,
+      "max_tokens": 128000,
       "mode": "responses",
       "output_cost_per_token": 5.5e-7,
       "output_cost_per_token_above_272k_tokens": 8.25e-7,
       "provider": "bedrock_mantle",
-      "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-6-luna.html",
+      "source": "https://aws.amazon.com/bedrock/pricing/",
       "supported_endpoints": [
         "/v1/chat/completions",
         "/v1/responses"
@@ -56231,6 +56359,41 @@
       "supported_output_modalities": [
         "text"
       ],
+      "supported_regions": [
+        "us-east-1",
+        "us-east-2",
+        "us-west-1",
+        "us-west-2",
+        "ca-central-1",
+        "ca-west-1",
+        "eu-central-1",
+        "eu-central-2",
+        "eu-north-1",
+        "eu-south-1",
+        "eu-south-2",
+        "eu-west-1",
+        "eu-west-2",
+        "eu-west-3",
+        "ap-east-2",
+        "ap-northeast-1",
+        "ap-northeast-2",
+        "ap-northeast-3",
+        "ap-south-1",
+        "ap-south-2",
+        "ap-southeast-1",
+        "ap-southeast-2",
+        "ap-southeast-3",
+        "ap-southeast-4",
+        "ap-southeast-5",
+        "ap-southeast-6",
+        "ap-southeast-7",
+        "il-central-1",
+        "af-south-1",
+        "sa-east-1",
+        "mx-central-1"
+      ],
+      "supports_audio_input": false,
+      "supports_audio_output": false,
       "supports_function_calling": true,
       "supports_minimal_reasoning_effort": false,
       "supports_prompt_caching": true,
@@ -56251,11 +56414,12 @@
       "input_cost_per_token_above_272k_tokens": 0.0000044,
       "max_input_tokens": 922000,
       "max_output_tokens": 128000,
+      "max_tokens": 128000,
       "mode": "responses",
       "output_cost_per_token": 0.000011,
       "output_cost_per_token_above_272k_tokens": 0.0000165,
       "provider": "bedrock_mantle",
-      "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-6-sol.html",
+      "source": "https://aws.amazon.com/bedrock/pricing/",
       "supported_endpoints": [
         "/v1/chat/completions",
         "/v1/responses"
@@ -56267,6 +56431,41 @@
       "supported_output_modalities": [
         "text"
       ],
+      "supported_regions": [
+        "us-east-1",
+        "us-east-2",
+        "us-west-1",
+        "us-west-2",
+        "ca-central-1",
+        "ca-west-1",
+        "eu-central-1",
+        "eu-central-2",
+        "eu-north-1",
+        "eu-south-1",
+        "eu-south-2",
+        "eu-west-1",
+        "eu-west-2",
+        "eu-west-3",
+        "ap-east-2",
+        "ap-northeast-1",
+        "ap-northeast-2",
+        "ap-northeast-3",
+        "ap-south-1",
+        "ap-south-2",
+        "ap-southeast-1",
+        "ap-southeast-2",
+        "ap-southeast-3",
+        "ap-southeast-4",
+        "ap-southeast-5",
+        "ap-southeast-6",
+        "ap-southeast-7",
+        "il-central-1",
+        "af-south-1",
+        "sa-east-1",
+        "mx-central-1"
+      ],
+      "supports_audio_input": false,
+      "supports_audio_output": false,
       "supports_function_calling": true,
       "supports_minimal_reasoning_effort": false,
       "supports_prompt_caching": true,
@@ -63298,11 +63497,14 @@
     },
     "chatgpt/gpt-5.6-sol": {
       "base_model": "gpt-5.6-sol",
+      "deprecation_date": "2026-12-23",
+      "deprecation_source": "https://learn.chatgpt.com/docs/models",
       "max_input_tokens": 922000,
       "max_output_tokens": 128000,
       "mode": "responses",
       "provider": "chatgpt",
       "source": "https://platform.openai.com/docs/models/gpt-5.6-sol",
+      "successor_model": "chatgpt/gpt-6.2-sol",
       "supported_endpoints": [
         "/v1/chat/completions",
         "/v1/responses"
@@ -63319,11 +63521,14 @@
     },
     "chatgpt/gpt-5.6-terra": {
       "base_model": "gpt-5.6-terra",
+      "deprecation_date": "2026-12-23",
+      "deprecation_source": "https://learn.chatgpt.com/docs/models",
       "max_input_tokens": 922000,
       "max_output_tokens": 128000,
       "mode": "responses",
       "provider": "chatgpt",
       "source": "https://platform.openai.com/docs/models/gpt-5.6-terra",
+      "successor_model": "chatgpt/gpt-6.1-terra",
       "supported_endpoints": [
         "/v1/chat/completions",
         "/v1/responses"
@@ -68360,8 +68565,11 @@
     "databricks/databricks-bge-large-en": {
       "base_model": "bge-large-en",
       "cache_creation_input_token_cost": 1.0003e-7,
+      "cache_creation_input_token_cost_priority": 1.75e-7,
       "cache_read_input_token_cost": 1.0003e-7,
+      "cache_read_input_token_cost_priority": 1.75e-7,
       "input_cost_per_token": 1.0003e-7,
+      "input_cost_per_token_priority": 1.75e-7,
       "input_dbu_cost_per_token": 0.000001429,
       "max_input_tokens": 512,
       "metadata": {
@@ -68369,6 +68577,7 @@
       },
       "mode": "embedding",
       "output_cost_per_token": 0,
+      "output_cost_per_token_priority": 0,
       "output_dbu_cost_per_token": 0,
       "output_vector_size": 1024,
       "provider": "databricks",
@@ -68869,6 +69078,8 @@
       "cache_creation_input_token_dbu_cost": 0.000053571,
       "cache_read_input_token_cost": 3.0002e-7,
       "cache_read_input_token_dbu_cost": 0.000004286,
+      "deprecation_date": "2027-03-15",
+      "deprecation_source": "https://docs.databricks.com/aws/en/machine-learning/retired-models-policy",
       "input_cost_per_token": 0.00000299999,
       "input_dbu_cost_per_token": 0.000042857,
       "max_input_tokens": 200000,
@@ -68882,6 +69093,7 @@
       "prompt_cache_min_tokens": 1024,
       "provider": "databricks",
       "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving",
+      "successor_model": "databricks/databricks-claude-sonnet-5-5",
       "supports_anthropic_thinking_payload": true,
       "supports_assistant_prefill": true,
       "supports_function_calling": true,
@@ -69024,8 +69236,11 @@
     "databricks/databricks-deepseek-v4-1-flash-1017": {
       "base_model": "deepseek-v4-1-flash",
       "cache_creation_input_token_cost": 3.0002e-7,
+      "cache_creation_input_token_cost_priority": 5.25e-7,
       "cache_read_input_token_cost": 7e-9,
+      "cache_read_input_token_cost_priority": 1.225e-8,
       "input_cost_per_token": 3e-7,
+      "input_cost_per_token_priority": 5.25e-7,
       "input_dbu_cost_per_token": 0.000004286,
       "max_input_tokens": 1000000,
       "max_output_tokens": 384000,
@@ -69034,6 +69249,7 @@
       },
       "mode": "chat",
       "output_cost_per_token": 0.0000012,
+      "output_cost_per_token_priority": 0.0000021,
       "output_dbu_cost_per_token": 0.000017143,
       "provider": "databricks",
       "source": "https://www.databricks.com/product/pricing/foundation-model-serving",
@@ -69785,8 +70001,11 @@
     "databricks/databricks-gemma-3-12b": {
       "base_model": "gemma-3-12b",
       "cache_creation_input_token_cost": 1.5001e-7,
+      "cache_creation_input_token_cost_priority": 2.625e-7,
       "cache_read_input_token_cost": 1.5001e-7,
+      "cache_read_input_token_cost_priority": 2.625e-7,
       "input_cost_per_token": 1.5e-7,
+      "input_cost_per_token_priority": 2.625e-7,
       "input_dbu_cost_per_token": 0.000002143,
       "max_input_tokens": 131072,
       "max_output_tokens": 8192,
@@ -69796,6 +70015,7 @@
       },
       "mode": "chat",
       "output_cost_per_token": 5e-7,
+      "output_cost_per_token_priority": 8.75e-7,
       "output_dbu_cost_per_token": 0.000007143,
       "provider": "databricks",
       "source": "https://www.databricks.com/product/pricing/foundation-model-serving",
@@ -70717,8 +70937,11 @@
     "databricks/databricks-gpt-oss-120b": {
       "base_model": "gpt-oss-120b",
       "cache_creation_input_token_cost": 1.5001e-7,
+      "cache_creation_input_token_cost_priority": 2.625e-7,
       "cache_read_input_token_cost": 1.5001e-7,
+      "cache_read_input_token_cost_priority": 2.625e-7,
       "input_cost_per_token": 1.5001e-7,
+      "input_cost_per_token_priority": 2.625e-7,
       "input_dbu_cost_per_token": 0.000002143,
       "max_input_tokens": 131072,
       "max_output_tokens": 131072,
@@ -70727,6 +70950,7 @@
       },
       "mode": "chat",
       "output_cost_per_token": 5.9997e-7,
+      "output_cost_per_token_priority": 0.00000105,
       "output_dbu_cost_per_token": 0.000008571,
       "provider": "databricks",
       "source": "https://www.databricks.com/product/pricing/foundation-model-serving",
@@ -70740,8 +70964,11 @@
     "databricks/databricks-gpt-oss-20b": {
       "base_model": "gpt-oss-20b",
       "cache_creation_input_token_cost": 7e-8,
+      "cache_creation_input_token_cost_priority": 1.225e-7,
       "cache_read_input_token_cost": 7e-8,
+      "cache_read_input_token_cost_priority": 1.225e-7,
       "input_cost_per_token": 7e-8,
+      "input_cost_per_token_priority": 1.225e-7,
       "input_dbu_cost_per_token": 0.000001,
       "max_input_tokens": 131072,
       "max_output_tokens": 131072,
@@ -70750,6 +70977,7 @@
       },
       "mode": "chat",
       "output_cost_per_token": 3.0002e-7,
+      "output_cost_per_token_priority": 5.25e-7,
       "output_dbu_cost_per_token": 0.000004286,
       "provider": "databricks",
       "source": "https://www.databricks.com/product/pricing/foundation-model-serving",
@@ -70762,13 +70990,13 @@
     },
     "databricks/databricks-grok-4-6": {
       "base_model": "grok-4-6",
-      "cache_creation_input_token_cost": 0.00000249998,
-      "cache_read_input_token_cost": 6.2503e-7,
+      "cache_creation_input_token_cost": 0.00000199998,
+      "cache_read_input_token_cost": 5.0002e-7,
       "input_cost_per_token": 0.000002,
       "input_dbu_cost_per_token": 0.000035714,
       "max_input_tokens": 500000,
       "metadata": {
-        "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields."
+        "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU, less the 20% promotional discount Databricks applies to this model until January 31, 2027. From February 1, 2027 the regular rates apply: input 35.714, output 107.143, and cache read 8.929 DBU per 1M tokens. The '*_dbu_cost_per_token' fields are the published DBU rates before the discount and are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields."
       },
       "mode": "chat",
       "output_cost_per_token": 0.000006,
@@ -70789,17 +71017,20 @@
     },
     "databricks/databricks-grok-4-7": {
       "base_model": "grok-4-7",
-      "cache_creation_input_token_cost": 0.00000249998,
-      "cache_read_input_token_cost": 6.2503e-7,
+      "cache_creation_input_token_cost": 0.00000199998,
+      "cache_read_input_token_cost": 5.0002e-7,
+      "cache_read_input_token_cost_above_200k_tokens": 9.9999e-7,
       "input_cost_per_token": 0.000002,
+      "input_cost_per_token_above_200k_tokens": 0.00000400002,
       "input_dbu_cost_per_token": 0.000035714,
       "max_input_tokens": 500000,
       "max_output_tokens": 500000,
       "metadata": {
-        "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields."
+        "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU, less the 20% promotional discount Databricks applies to this model until January 31, 2027. From February 1, 2027 the regular rates apply: input 35.714, output 107.143, and cache read 8.929 DBU per 1M tokens, and above 200K input tokens input 71.429, output 214.286, and cache read 17.857 DBU per 1M tokens. The '*_dbu_cost_per_token' fields are the published DBU rates before the discount and are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields."
       },
       "mode": "chat",
       "output_cost_per_token": 0.000006,
+      "output_cost_per_token_above_200k_tokens": 0.00001200002,
       "output_dbu_cost_per_token": 0.00010714,
       "provider": "databricks",
       "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving",
@@ -70819,8 +71050,11 @@
     "databricks/databricks-gte-large-en": {
       "base_model": "gte-large-en-v1.5",
       "cache_creation_input_token_cost": 1.2999e-7,
+      "cache_creation_input_token_cost_priority": 2.275e-7,
       "cache_read_input_token_cost": 1.2999e-7,
+      "cache_read_input_token_cost_priority": 2.275e-7,
       "input_cost_per_token": 1.2999e-7,
+      "input_cost_per_token_priority": 2.275e-7,
       "input_dbu_cost_per_token": 0.000001857,
       "max_input_tokens": 8192,
       "metadata": {
@@ -70828,6 +71062,7 @@
       },
       "mode": "embedding",
       "output_cost_per_token": 0,
+      "output_cost_per_token_priority": 0,
       "output_dbu_cost_per_token": 0,
       "output_vector_size": 1024,
       "provider": "databricks",
@@ -70940,8 +71175,11 @@
     "databricks/databricks-kimi-k3-1-pro": {
       "base_model": "kimi-k3-1-pro",
       "cache_creation_input_token_cost": 0.00000199997,
+      "cache_creation_input_token_cost_priority": 0.0000035,
       "cache_read_input_token_cost": 1.9999e-7,
+      "cache_read_input_token_cost_priority": 3.5e-7,
       "input_cost_per_token": 0.000002,
+      "input_cost_per_token_priority": 0.0000035,
       "input_dbu_cost_per_token": 0.000028571,
       "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
@@ -70950,6 +71188,7 @@
       },
       "mode": "chat",
       "output_cost_per_token": 0.000009999999999999999,
+      "output_cost_per_token_priority": 0.0000175,
       "output_dbu_cost_per_token": 0.000142857,
       "provider": "databricks",
       "source": "https://www.databricks.com/product/pricing/foundation-model-serving",
@@ -71000,8 +71239,11 @@
     "databricks/databricks-llama-4-maverick": {
       "base_model": "llama-4-maverick",
       "cache_creation_input_token_cost": 5.0001e-7,
+      "cache_creation_input_token_cost_priority": 8.75e-7,
       "cache_read_input_token_cost": 5.0001e-7,
+      "cache_read_input_token_cost_priority": 8.75e-7,
       "input_cost_per_token": 5e-7,
+      "input_cost_per_token_priority": 8.75e-7,
       "input_dbu_cost_per_token": 0.000007143,
       "max_input_tokens": 128000,
       "max_output_tokens": 128000,
@@ -71010,6 +71252,7 @@
       },
       "mode": "chat",
       "output_cost_per_token": 0.0000015,
+      "output_cost_per_token_priority": 0.000002625,
       "output_dbu_cost_per_token": 0.000021429,
       "provider": "databricks",
       "source": "https://www.databricks.com/product/pricing/foundation-model-serving",
@@ -71018,8 +71261,11 @@
     "databricks/databricks-meta-llama-3-1-8b-instruct": {
       "base_model": "llama-3-1-8b-instruct",
       "cache_creation_input_token_cost": 1.5001e-7,
+      "cache_creation_input_token_cost_priority": 2.625e-7,
       "cache_read_input_token_cost": 1.5001e-7,
+      "cache_read_input_token_cost_priority": 2.625e-7,
       "input_cost_per_token": 1.5e-7,
+      "input_cost_per_token_priority": 2.625e-7,
       "input_dbu_cost_per_token": 0.0000021429999999999996,
       "max_input_tokens": 128000,
       "max_output_tokens": 128000,
@@ -71028,6 +71274,7 @@
       },
       "mode": "chat",
       "output_cost_per_token": 4.5e-7,
+      "output_cost_per_token_priority": 7.875e-7,
       "output_dbu_cost_per_token": 0.000006429000000000001,
       "provider": "databricks",
       "source": "https://www.databricks.com/product/pricing/foundation-model-serving"
@@ -71035,8 +71282,11 @@
     "databricks/databricks-meta-llama-3-3-70b-instruct": {
       "base_model": "llama-3.3-70b-instruct",
       "cache_creation_input_token_cost": 5.0001e-7,
+      "cache_creation_input_token_cost_priority": 8.75e-7,
       "cache_read_input_token_cost": 5.0001e-7,
+      "cache_read_input_token_cost_priority": 8.75e-7,
       "input_cost_per_token": 5e-7,
+      "input_cost_per_token_priority": 8.75e-7,
       "input_dbu_cost_per_token": 0.000007143,
       "max_input_tokens": 131072,
       "max_output_tokens": 8192,
@@ -71046,6 +71296,7 @@
       },
       "mode": "chat",
       "output_cost_per_token": 0.0000015,
+      "output_cost_per_token_priority": 0.000002625,
       "output_dbu_cost_per_token": 0.000021429,
       "provider": "databricks",
       "source": "https://www.databricks.com/product/pricing/foundation-model-serving",
@@ -71059,14 +71310,18 @@
     "databricks/databricks-openjev-qwen35-4b": {
       "base_model": "openjev-qwen35-4b",
       "cache_creation_input_token_cost": 4.2e-8,
+      "cache_creation_input_token_cost_priority": 7.35e-8,
       "cache_read_input_token_cost": 4.2e-8,
+      "cache_read_input_token_cost_priority": 7.35e-8,
       "input_cost_per_token": 4.2e-8,
+      "input_cost_per_token_priority": 7.35e-8,
       "input_dbu_cost_per_token": 6e-7,
       "metadata": {
         "notes": "Pay-per-token Foundation Model API decision endpoint (OpenJev, Qwen 3.5 4B) queried through the System One API. The serving-endpoints API lists it at 0.6 DBUs per 1M input tokens (input_price on the foundation_model entry, read 2026-10-27); input_cost_per_token is that dbu cost * $0.070, the same conversion as the other databricks rows. Output is free. Databricks publishes no cache rates for it, so cache tokens bill at the input rate."
       },
       "mode": "decisions",
       "output_cost_per_token": 0,
+      "output_cost_per_token_priority": 0,
       "output_dbu_cost_per_token": 0,
       "provider": "databricks",
       "source": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models",
@@ -71075,8 +71330,11 @@
     "databricks/databricks-qwen3-embedding-0-6b": {
       "base_model": "qwen3-embedding-0.6b",
       "cache_creation_input_token_cost": 2.002e-8,
+      "cache_creation_input_token_cost_priority": 3.5e-8,
       "cache_read_input_token_cost": 2.002e-8,
+      "cache_read_input_token_cost_priority": 3.5e-8,
       "input_cost_per_token": 2.002e-8,
+      "input_cost_per_token_priority": 3.5e-8,
       "input_dbu_cost_per_token": 2.86e-7,
       "max_input_tokens": 32768,
       "metadata": {
@@ -71084,6 +71342,7 @@
       },
       "mode": "embedding",
       "output_cost_per_token": 0,
+      "output_cost_per_token_priority": 0,
       "output_dbu_cost_per_token": 0,
       "output_vector_size": 1024,
       "provider": "databricks",
@@ -71092,8 +71351,11 @@
     "databricks/databricks-qwen3-next-80b-a3b-instruct": {
       "base_model": "qwen3-next-80b-a3b-instruct",
       "cache_creation_input_token_cost": 1.5001e-7,
+      "cache_creation_input_token_cost_priority": 2.625e-7,
       "cache_read_input_token_cost": 1.5001e-7,
+      "cache_read_input_token_cost_priority": 2.625e-7,
       "input_cost_per_token": 1.5001e-7,
+      "input_cost_per_token_priority": 2.625e-7,
       "input_dbu_cost_per_token": 0.000002143,
       "max_input_tokens": 262144,
       "metadata": {
@@ -71101,6 +71363,7 @@
       },
       "mode": "chat",
       "output_cost_per_token": 0.00000120001,
+      "output_cost_per_token_priority": 0.0000021,
       "output_dbu_cost_per_token": 0.000017143,
       "provider": "databricks",
       "source": "https://www.databricks.com/product/pricing/foundation-model-serving",
@@ -71456,6 +71719,7 @@
       "base_model": "databricks-claude-sonnet-4-5",
       "cache_creation_input_token_cost": 0.00000374997,
       "cache_read_input_token_cost": 3.0002e-7,
+      "deprecation_date": "2027-03-15",
       "input_cost_per_token": 0.00000299999,
       "max_input_tokens": 200000,
       "max_output_tokens": 64000,
@@ -74986,11 +75250,11 @@
     "deepinfra/zai-org/GLM-5.3-Flash": {
       "base_model": "glm-5.3-flash",
       "cache_read_input_token_cost": 3e-8,
-      "input_cost_per_token": 9e-8,
+      "input_cost_per_token": 1.5e-7,
       "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
       "mode": "chat",
-      "output_cost_per_token": 3e-7,
+      "output_cost_per_token": 5e-7,
       "provider": "deepinfra",
       "source": "https://deepinfra.com/zai-org/GLM-5.3-Flash",
       "supports_function_calling": true,
@@ -76004,6 +76268,10 @@
     "elevenlabs/scribe_v3_live": {
       "base_model": "scribe-v3-live",
       "input_cost_per_second": 0.0000611111,
+      "metadata": {
+        "calculation": "$0.22/hour = $0.003667/minute = $0.000061111 per second",
+        "original_pricing_per_hour": 0.22
+      },
       "mode": "audio_transcription",
       "output_cost_per_second": 0,
       "provider": "elevenlabs",
@@ -76019,6 +76287,19 @@
       ],
       "supports_audio_input": true,
       "supports_native_streaming": true
+    },
+    "elevenlabs/scribe_v3_live/keyterms": {
+      "base_model": "scribe-v3-live/keyterms",
+      "input_cost_per_second": 0.000013889,
+      "metadata": {
+        "calculation": "$0.05/hour = $0.000013889 per second",
+        "note": "Keyterm prompting add-on for Scribe v3 Live, billed on top of the base rate",
+        "original_pricing_per_hour": 0.05
+      },
+      "mode": "audio_transcription",
+      "output_cost_per_second": 0,
+      "provider": "elevenlabs",
+      "source": "https://elevenlabs.io/pricing/api"
     },
     "embed-english-light-v3.0": {
       "base_model": "embed-english-light",
@@ -79883,6 +80164,74 @@
       ],
       "supported_output_modalities": [
         "video"
+      ]
+    },
+    "fal_ai/blackforestlabs/flux-3.1/edit-image": {
+      "base_model": "blackforestlabs/flux-3.1/edit-image",
+      "metadata": {
+        "notes": "per output image by the request's resolution field; output_cost_per_image is the default 1k rate; aspect ratio and the number of reference images (up to 10) do not change the price"
+      },
+      "mode": "image_generation",
+      "output_cost_per_image": 0.03,
+      "output_cost_per_image_1K": 0.03,
+      "output_cost_per_image_2K": 0.06,
+      "output_cost_per_image_4K": 0.28,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/blackforestlabs/flux-3.1/edit-image",
+      "supported_endpoints": [
+        "/v1/images/edits",
+        "/v1/images/generations"
+      ],
+      "supports_vision": true
+    },
+    "fal_ai/blackforestlabs/flux-3.1/fast/edit-image": {
+      "base_model": "blackforestlabs/flux-3.1/fast/edit-image",
+      "metadata": {
+        "notes": "per output image by the request's resolution field; output_cost_per_image is the default 1k rate; aspect ratio and the number of reference images (up to 10) do not change the price"
+      },
+      "mode": "image_generation",
+      "output_cost_per_image": 0.015,
+      "output_cost_per_image_1K": 0.015,
+      "output_cost_per_image_2K": 0.04,
+      "output_cost_per_image_4K": 0.11,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/blackforestlabs/flux-3.1/fast/edit-image",
+      "supported_endpoints": [
+        "/v1/images/edits",
+        "/v1/images/generations"
+      ],
+      "supports_vision": true
+    },
+    "fal_ai/blackforestlabs/flux-3.1/fast/text-to-image": {
+      "base_model": "blackforestlabs/flux-3.1/fast/text-to-image",
+      "metadata": {
+        "notes": "per output image by the request's resolution field; output_cost_per_image is the default 1k rate; aspect ratio does not change the price"
+      },
+      "mode": "image_generation",
+      "output_cost_per_image": 0.015,
+      "output_cost_per_image_1K": 0.015,
+      "output_cost_per_image_2K": 0.04,
+      "output_cost_per_image_4K": 0.11,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/blackforestlabs/flux-3.1/fast/text-to-image",
+      "supported_endpoints": [
+        "/v1/images/generations"
+      ]
+    },
+    "fal_ai/blackforestlabs/flux-3.1/text-to-image": {
+      "base_model": "blackforestlabs/flux-3.1/text-to-image",
+      "metadata": {
+        "notes": "per output image by the request's resolution field; output_cost_per_image is the default 1k rate; aspect ratio does not change the price"
+      },
+      "mode": "image_generation",
+      "output_cost_per_image": 0.03,
+      "output_cost_per_image_1K": 0.03,
+      "output_cost_per_image_2K": 0.06,
+      "output_cost_per_image_4K": 0.28,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/blackforestlabs/flux-3.1/text-to-image",
+      "supported_endpoints": [
+        "/v1/images/generations"
       ]
     },
     "fal_ai/blackforestlabs/flux-3/draft-enhance": {
@@ -84284,6 +84633,46 @@
       ],
       "supports_vision": true
     },
+    "fal_ai/fal-ai/hunyuan-3d/v3.1/pro/image-to-3d": {
+      "base_model": "hunyuan-3d/v3.1/pro/image-to-3d",
+      "metadata": {
+        "comment": "image-to-3D, returns a mesh; fal bills $0.02 per unit and reports the unit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.02,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/fal-ai/hunyuan-3d/v3.1/pro/image-to-3d"
+    },
+    "fal_ai/fal-ai/hunyuan-3d/v3.1/pro/text-to-3d": {
+      "base_model": "hunyuan-3d/v3.1/pro/text-to-3d",
+      "metadata": {
+        "comment": "text-to-3D, returns a mesh; fal bills $0.02 per unit and reports the unit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.02,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/fal-ai/hunyuan-3d/v3.1/pro/text-to-3d"
+    },
+    "fal_ai/fal-ai/hunyuan-3d/v3.1/rapid/image-to-3d": {
+      "base_model": "hunyuan-3d/v3.1/rapid/image-to-3d",
+      "metadata": {
+        "comment": "image-to-3D, returns a mesh; fal bills $0.02 per unit and reports the unit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.02,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/fal-ai/hunyuan-3d/v3.1/rapid/image-to-3d"
+    },
+    "fal_ai/fal-ai/hunyuan-3d/v3.1/rapid/text-to-3d": {
+      "base_model": "hunyuan-3d/v3.1/rapid/text-to-3d",
+      "metadata": {
+        "comment": "text-to-3D, returns a mesh; fal bills $0.02 per unit and reports the unit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.02,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/fal-ai/hunyuan-3d/v3.1/rapid/text-to-3d"
+    },
     "fal_ai/fal-ai/hunyuan-image/v2.1/text-to-image": {
       "base_model": "hunyuan-image/v2.1/text-to-image",
       "metadata": {
@@ -84408,6 +84797,26 @@
       "supported_output_modalities": [
         "video"
       ]
+    },
+    "fal_ai/fal-ai/hunyuan3d-v3/image-to-3d": {
+      "base_model": "hunyuan3d-v3/image-to-3d",
+      "metadata": {
+        "comment": "image-to-3D, returns a mesh; fal bills $0.02 per unit and reports the unit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.02,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/fal-ai/hunyuan3d-v3/image-to-3d"
+    },
+    "fal_ai/fal-ai/hunyuan3d-v3/text-to-3d": {
+      "base_model": "hunyuan3d-v3/text-to-3d",
+      "metadata": {
+        "comment": "text-to-3D, returns a mesh; fal bills $0.02 per unit and reports the unit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.02,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/fal-ai/hunyuan3d-v3/text-to-3d"
     },
     "fal_ai/fal-ai/hunyuan_world": {
       "base_model": "hunyuan-world",
@@ -86660,6 +87069,66 @@
         "/v1/images/generations"
       ],
       "supports_vision": true
+    },
+    "fal_ai/fal-ai/meshy/rigging": {
+      "base_model": "meshy/rigging",
+      "metadata": {
+        "comment": "3D-to-3D rigging, returns a rigged mesh; fal bills $0.8 per generation and reports the generation count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.8,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/fal-ai/meshy/rigging"
+    },
+    "fal_ai/fal-ai/meshy/rigging/multi-animation": {
+      "base_model": "meshy/rigging/multi-animation",
+      "metadata": {
+        "comment": "3D-to-3D rigging with animations, returns a rigged mesh; fal bills $0.8 per generation and reports the generation count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.8,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/fal-ai/meshy/rigging/multi-animation"
+    },
+    "fal_ai/fal-ai/meshy/v6-preview/image-to-3d": {
+      "base_model": "meshy/v6-preview/image-to-3d",
+      "metadata": {
+        "comment": "image-to-3D, returns a mesh; fal bills $0.8 per generation and reports the generation count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.8,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/fal-ai/meshy/v6-preview/image-to-3d"
+    },
+    "fal_ai/fal-ai/meshy/v6-preview/text-to-3d": {
+      "base_model": "meshy/v6-preview/text-to-3d",
+      "metadata": {
+        "comment": "text-to-3D, returns a mesh; fal bills $0.8 per generation and reports the generation count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.8,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/fal-ai/meshy/v6-preview/text-to-3d"
+    },
+    "fal_ai/fal-ai/meshy/v6/image-to-3d": {
+      "base_model": "meshy/v6/image-to-3d",
+      "metadata": {
+        "comment": "image-to-3D, returns a mesh; fal bills $0.8 per generation and reports the generation count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.8,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/fal-ai/meshy/v6/image-to-3d"
+    },
+    "fal_ai/fal-ai/meshy/v6/text-to-3d": {
+      "base_model": "meshy/v6/text-to-3d",
+      "metadata": {
+        "comment": "text-to-3D, returns a mesh; fal bills $0.8 per generation and reports the generation count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.8,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/fal-ai/meshy/v6/text-to-3d"
     },
     "fal_ai/fal-ai/minimax/hailuo-02-fast/image-to-video": {
       "base_model": "hailuo-02-fast/image-to-video",
@@ -91011,6 +91480,136 @@
         "video"
       ]
     },
+    "fal_ai/hitem3d/hi3d/image-to-3d": {
+      "base_model": "hitem3d/hi3d/image-to-3d",
+      "metadata": {
+        "comment": "image-to-3D, returns a mesh; fal bills $0.02 per credit and reports the credit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.02,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/hitem3d/hi3d/image-to-3d"
+    },
+    "fal_ai/hitem3d/hi3d/multi-view-to-3d": {
+      "base_model": "hitem3d/hi3d/multi-view-to-3d",
+      "metadata": {
+        "comment": "multi-view-to-3D, returns a mesh; fal bills $0.02 per credit and reports the credit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.02,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/hitem3d/hi3d/multi-view-to-3d"
+    },
+    "fal_ai/hitem3d/hi3d/multicolor": {
+      "base_model": "hitem3d/hi3d/multicolor",
+      "metadata": {
+        "comment": "3D-to-3D multicolor conversion, returns a mesh; fal bills $0.02 per credit and reports the credit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.02,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/hitem3d/hi3d/multicolor"
+    },
+    "fal_ai/hitem3d/hi3d/split": {
+      "base_model": "hitem3d/hi3d/split",
+      "metadata": {
+        "comment": "3D-to-3D part splitting, returns meshes; fal bills $0.02 per credit and reports the credit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.02,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/hitem3d/hi3d/split"
+    },
+    "fal_ai/hitem3d/hi3d/texture": {
+      "base_model": "hitem3d/hi3d/texture",
+      "metadata": {
+        "comment": "3D-to-3D texturing, returns a mesh; fal bills $0.02 per credit and reports the credit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.02,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/hitem3d/hi3d/texture"
+    },
+    "fal_ai/hitem3d/hi3d/v3.0/image-to-3d": {
+      "base_model": "hitem3d/hi3d/v3.0/image-to-3d",
+      "metadata": {
+        "comment": "image-to-3D, returns a mesh; fal bills $0.02 per credit and reports the credit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.02,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/hitem3d/hi3d/v3.0/image-to-3d"
+    },
+    "fal_ai/hitem3d/hi3d/v3.0/multi-view-to-3d": {
+      "base_model": "hitem3d/hi3d/v3.0/multi-view-to-3d",
+      "metadata": {
+        "comment": "multi-view-to-3D, returns a mesh; fal bills $0.02 per credit and reports the credit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.02,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/hitem3d/hi3d/v3.0/multi-view-to-3d"
+    },
+    "fal_ai/hunyuan-3d/v3.6/image-to-3d": {
+      "base_model": "hunyuan-3d/v3.6/image-to-3d",
+      "metadata": {
+        "comment": "image-to-3D, returns a mesh; fal bills $0.02 per unit and reports the unit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.02,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/hunyuan-3d/v3.6/image-to-3d"
+    },
+    "fal_ai/hunyuan-3d/v3.6/text-to-3d": {
+      "base_model": "hunyuan-3d/v3.6/text-to-3d",
+      "metadata": {
+        "comment": "text-to-3D, returns a mesh; fal bills $0.02 per unit and reports the unit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.02,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/hunyuan-3d/v3.6/text-to-3d"
+    },
+    "fal_ai/hyper3d/lowpoly/image-to-3d": {
+      "base_model": "hyper3d/lowpoly/image-to-3d",
+      "metadata": {
+        "comment": "image-to-3D, returns a mesh; fal bills $0.4 per unit and reports the unit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.4,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/hyper3d/lowpoly/image-to-3d"
+    },
+    "fal_ai/hyper3d/lowpoly/mesh-to-3d": {
+      "base_model": "hyper3d/lowpoly/mesh-to-3d",
+      "metadata": {
+        "comment": "mesh-to-3D, returns a mesh; fal bills $0.4 per unit and reports the unit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.4,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/hyper3d/lowpoly/mesh-to-3d"
+    },
+    "fal_ai/hyper3d/lowpoly/text-to-3d": {
+      "base_model": "hyper3d/lowpoly/text-to-3d",
+      "metadata": {
+        "comment": "text-to-3D, returns a mesh; fal bills $0.4 per unit and reports the unit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.4,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/hyper3d/lowpoly/text-to-3d"
+    },
+    "fal_ai/hyper3d/rigging": {
+      "base_model": "hyper3d/rigging",
+      "metadata": {
+        "comment": "3D-to-3D rigging, returns a rigged mesh; fal bills $0.4 per unit and reports the unit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.4,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/hyper3d/rigging"
+    },
     "fal_ai/ideogram/v4.5": {
       "base_model": "ideogram/v4.5",
       "mode": "image_generation",
@@ -91614,6 +92213,136 @@
         "/v1/images/generations"
       ]
     },
+    "fal_ai/meshy/n1/retexture": {
+      "base_model": "meshy/n1/retexture",
+      "metadata": {
+        "comment": "3D-to-3D retexturing, returns a mesh; fal bills $0.3 per unit and reports the unit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.3,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/meshy/n1/retexture"
+    },
+    "fal_ai/meshy/relief": {
+      "base_model": "meshy/relief",
+      "metadata": {
+        "comment": "image-to-3D relief, returns a mesh; fal bills $0.8 per unit and reports the unit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.8,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/meshy/relief"
+    },
+    "fal_ai/meshy/rigging": {
+      "base_model": "meshy/rigging",
+      "metadata": {
+        "comment": "3D-to-3D rigging, returns a rigged mesh; fal bills $0.8 per generation and reports the generation count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.8,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/meshy/rigging"
+    },
+    "fal_ai/meshy/rigging/multi-animation": {
+      "base_model": "meshy/rigging/multi-animation",
+      "metadata": {
+        "comment": "3D-to-3D rigging with animations, returns a rigged mesh; fal bills $0.8 per generation and reports the generation count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.8,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/meshy/rigging/multi-animation"
+    },
+    "fal_ai/meshy/t2.5/image-to-3d": {
+      "base_model": "meshy/t2.5/image-to-3d",
+      "metadata": {
+        "comment": "image-to-3D, returns a mesh; fal bills $0.8 per generation and reports the generation count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.8,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/meshy/t2.5/image-to-3d"
+    },
+    "fal_ai/meshy/t2.5/text-to-3d": {
+      "base_model": "meshy/t2.5/text-to-3d",
+      "metadata": {
+        "comment": "text-to-3D, returns a mesh; fal bills $0.8 per generation and reports the generation count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.8,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/meshy/t2.5/text-to-3d"
+    },
+    "fal_ai/meshy/t2/image-to-3d": {
+      "base_model": "meshy/t2/image-to-3d",
+      "metadata": {
+        "comment": "image-to-3D, returns a mesh; fal bills $0.8 per generation and reports the generation count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.8,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/meshy/t2/image-to-3d"
+    },
+    "fal_ai/meshy/t2/text-to-3d": {
+      "base_model": "meshy/t2/text-to-3d",
+      "metadata": {
+        "comment": "text-to-3D, returns a mesh; fal bills $0.8 per generation and reports the generation count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.8,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/meshy/t2/text-to-3d"
+    },
+    "fal_ai/meshy/v6-lite/retexture": {
+      "base_model": "meshy/v6-lite/retexture",
+      "metadata": {
+        "comment": "3D-to-3D retexturing, returns a mesh; fal bills $0.3 per generation and reports the generation count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.3,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/meshy/v6-lite/retexture"
+    },
+    "fal_ai/meshy/v6/retexture": {
+      "base_model": "meshy/v6/retexture",
+      "metadata": {
+        "comment": "3D-to-3D retexturing, returns a mesh; fal bills $0.3 per generation and reports the generation count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.3,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/meshy/v6/retexture"
+    },
+    "fal_ai/meshy/v7.1/image-to-3d": {
+      "base_model": "meshy/v7.1/image-to-3d",
+      "metadata": {
+        "comment": "image-to-3D, returns a mesh; fal bills $0.8 per generation and reports the generation count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.8,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/meshy/v7.1/image-to-3d"
+    },
+    "fal_ai/meshy/v7.1/multi-image-to-3d": {
+      "base_model": "meshy/v7.1/multi-image-to-3d",
+      "metadata": {
+        "comment": "multi-image-to-3D, returns a mesh; fal bills $0.8 per generation and reports the generation count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.8,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/meshy/v7.1/multi-image-to-3d"
+    },
+    "fal_ai/meshy/v7.1/text-to-3d": {
+      "base_model": "meshy/v7.1/text-to-3d",
+      "metadata": {
+        "comment": "text-to-3D, returns a mesh; fal bills $0.8 per generation and reports the generation count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.8,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/meshy/v7.1/text-to-3d"
+    },
     "fal_ai/meta/muse-image/edit": {
       "base_model": "muse-image/edit",
       "mode": "image_generation",
@@ -91703,6 +92432,26 @@
       "supported_endpoints": [
         "/v1/images/generations"
       ]
+    },
+    "fal_ai/microsoft/moge-2": {
+      "base_model": "moge-2",
+      "metadata": {
+        "comment": "image-to-3D geometry estimation; fal bills $0.01 per megapixel and reports the megapixel count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.01,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/microsoft/moge-2"
+    },
+    "fal_ai/microsoft/moge-3": {
+      "base_model": "moge-3",
+      "metadata": {
+        "comment": "image-to-3D geometry estimation; fal bills $0.015 per megapixel and reports the megapixel count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.015,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/microsoft/moge-3"
     },
     "fal_ai/minimax/h3-max-turbo/extend-video": {
       "base_model": "h3-max-turbo/extend-video",
@@ -93053,6 +93802,116 @@
       "supported_output_modalities": [
         "video"
       ]
+    },
+    "fal_ai/tripo3d/h3.1/image-to-3d": {
+      "base_model": "tripo3d/h3.1/image-to-3d",
+      "metadata": {
+        "comment": "image-to-3D, returns a mesh; fal bills $0.01 per credit and reports the credit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.01,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/tripo3d/h3.1/image-to-3d"
+    },
+    "fal_ai/tripo3d/h3.1/multiview-to-3d": {
+      "base_model": "tripo3d/h3.1/multiview-to-3d",
+      "metadata": {
+        "comment": "multiview-to-3D, returns a mesh; fal bills $0.01 per credit and reports the credit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.01,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/tripo3d/h3.1/multiview-to-3d"
+    },
+    "fal_ai/tripo3d/h3.1/text-to-3d": {
+      "base_model": "tripo3d/h3.1/text-to-3d",
+      "metadata": {
+        "comment": "text-to-3D, returns a mesh; fal bills $0.01 per credit and reports the credit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.01,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/tripo3d/h3.1/text-to-3d"
+    },
+    "fal_ai/tripo3d/p1/image-to-3d": {
+      "base_model": "tripo3d/p1/image-to-3d",
+      "metadata": {
+        "comment": "image-to-3D, returns a mesh; fal bills $0.01 per credit and reports the credit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.01,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/tripo3d/p1/image-to-3d"
+    },
+    "fal_ai/tripo3d/p1/text-to-3d": {
+      "base_model": "tripo3d/p1/text-to-3d",
+      "metadata": {
+        "comment": "text-to-3D, returns a mesh; fal bills $0.01 per credit and reports the credit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.01,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/tripo3d/p1/text-to-3d"
+    },
+    "fal_ai/tripo3d/p2/image-to-3d": {
+      "base_model": "tripo3d/p2/image-to-3d",
+      "metadata": {
+        "comment": "image-to-3D, returns a mesh; fal bills $0.01 per credit and reports the credit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.01,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/tripo3d/p2/image-to-3d"
+    },
+    "fal_ai/tripo3d/p2/text-to-3d": {
+      "base_model": "tripo3d/p2/text-to-3d",
+      "metadata": {
+        "comment": "text-to-3D, returns a mesh; fal bills $0.01 per credit and reports the credit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.01,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/tripo3d/p2/text-to-3d"
+    },
+    "fal_ai/tripo3d/tripo/remesh": {
+      "base_model": "tripo3d/tripo/remesh",
+      "metadata": {
+        "comment": "3D-to-3D remeshing, returns a mesh; fal bills $0.01 per unit and reports the unit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.01,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/tripo3d/tripo/remesh"
+    },
+    "fal_ai/tripo3d/tripo/segment": {
+      "base_model": "tripo3d/tripo/segment",
+      "metadata": {
+        "comment": "3D-to-3D segmentation, returns a mesh; fal bills $0.01 per unit and reports the unit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.01,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/tripo3d/tripo/segment"
+    },
+    "fal_ai/tripo3d/tripo/v2.5/image-to-3d": {
+      "base_model": "tripo3d/tripo/v2.5/image-to-3d",
+      "metadata": {
+        "comment": "image-to-3D, returns a mesh; fal bills $0.01 per credit and reports the credit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.01,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/tripo3d/tripo/v2.5/image-to-3d"
+    },
+    "fal_ai/tripo3d/tripo/v2.5/multiview-to-3d": {
+      "base_model": "tripo3d/tripo/v2.5/multiview-to-3d",
+      "metadata": {
+        "comment": "multiview-to-3D, returns a mesh; fal bills $0.01 per credit and reports the credit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+      },
+      "mode": "image_generation",
+      "output_cost_per_billable_unit": 0.01,
+      "provider": "fal_ai",
+      "source": "https://fal.ai/models/tripo3d/tripo/v2.5/multiview-to-3d"
     },
     "fal_ai/vast/eden-live-14b-video": {
       "base_model": "vast/eden-live-14b-video",
@@ -94447,6 +95306,7 @@
       "input_cost_per_token": 0.000003,
       "input_cost_per_token_priority": 0.00000375,
       "max_input_tokens": 1048576,
+      "max_output_tokens": 131072,
       "max_tokens": 1048576,
       "mode": "chat",
       "output_cost_per_token": 0.000014999999999999999,
@@ -94893,6 +95753,7 @@
       "input_cost_per_token": 7e-8,
       "input_cost_per_token_priority": 8.75e-8,
       "max_input_tokens": 524288,
+      "max_output_tokens": 65536,
       "max_tokens": 524288,
       "mode": "chat",
       "output_cost_per_token": 2.8100000000000004e-7,
@@ -94936,6 +95797,7 @@
       "input_cost_per_token": 1.5e-7,
       "input_cost_per_token_priority": 1.875e-7,
       "max_input_tokens": 1048576,
+      "max_output_tokens": 131072,
       "max_tokens": 1048576,
       "mode": "chat",
       "output_cost_per_token": 5e-7,
@@ -94957,6 +95819,7 @@
       "input_cost_per_token": 3e-7,
       "input_cost_per_token_priority": 3.75e-7,
       "max_input_tokens": 1048576,
+      "max_output_tokens": 131072,
       "max_tokens": 1048576,
       "mode": "chat",
       "output_cost_per_token": 0.000001,
@@ -95788,6 +96651,7 @@
       "input_cost_per_token": 0.0000012499999999999999,
       "input_cost_per_token_priority": 0.000001875,
       "max_input_tokens": 1048576,
+      "max_output_tokens": 131072,
       "max_tokens": 1048576,
       "mode": "chat",
       "output_cost_per_token": 0.00000425,
@@ -96727,6 +97591,7 @@
       "input_cost_per_token": 0.000002,
       "input_cost_per_token_priority": 0.000003,
       "max_input_tokens": 262144,
+      "max_output_tokens": 4000,
       "mode": "chat",
       "output_cost_per_token": 0.000006,
       "output_cost_per_token_priority": 0.000009,
@@ -96749,6 +97614,7 @@
       "input_cost_per_token": 0.0000015,
       "input_cost_per_token_priority": 0.000001875,
       "max_input_tokens": 262144,
+      "max_output_tokens": 32768,
       "max_tokens": 262144,
       "mode": "chat",
       "output_cost_per_token": 0.0000045,
@@ -98363,6 +99229,7 @@
       "input_cost_per_token": 0.000002,
       "input_cost_per_token_priority": 0.000003,
       "max_input_tokens": 262144,
+      "max_output_tokens": 4000,
       "mode": "chat",
       "output_cost_per_token": 0.000006,
       "output_cost_per_token_priority": 0.000009,
@@ -102477,20 +103344,6 @@
       "supports_vision": true,
       "supports_web_search": false
     },
-    "gemini/imagen-3.0-fast-generate-001": {
-      "base_model": "imagen-3.0-fast-generate",
-      "mode": "image_generation",
-      "output_cost_per_image": 0.02,
-      "provider": "gemini",
-      "source": "https://cloud.google.com/vertex-ai/generative-ai/pricing"
-    },
-    "gemini/imagen-3.0-generate-001": {
-      "base_model": "imagen-3.0-generate",
-      "mode": "image_generation",
-      "output_cost_per_image": 0.04,
-      "provider": "gemini",
-      "source": "https://cloud.google.com/vertex-ai/generative-ai/pricing"
-    },
     "gemini/learnlm-1.5-pro-experimental": {
       "base_model": "learnlm-1.5-pro",
       "input_cost_per_audio_per_second": 0,
@@ -103829,7 +104682,7 @@
       "supports_vision": true
     },
     "github_copilot/gpt-astra-latest": {
-      "alias_of": "github_copilot/gpt-6-astra",
+      "alias_of": "github_copilot/gpt-6.2-astra",
       "base_model": "gpt-astra"
     },
     "github_copilot/gpt-luna-latest": {
@@ -103837,7 +104690,7 @@
       "base_model": "gpt-luna"
     },
     "github_copilot/gpt-sol-latest": {
-      "alias_of": "github_copilot/gpt-6.1-sol",
+      "alias_of": "github_copilot/gpt-6.2-sol",
       "base_model": "gpt-sol"
     },
     "github_copilot/gpt-terra-latest": {
@@ -103947,6 +104800,8 @@
     "github_copilot/mai-code-1.1-flash": {
       "base_model": "mai-code-1.1-flash",
       "cache_read_input_token_cost": 2e-8,
+      "deprecation_date": "2026-12-18",
+      "deprecation_source": "https://github.blog/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december",
       "input_cost_per_token": 2e-7,
       "max_input_tokens": 128000,
       "max_output_tokens": 128000,
@@ -103954,6 +104809,7 @@
       "output_cost_per_token": 0.0000012,
       "provider": "github_copilot",
       "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "successor_model": "github_copilot/mai-code-2-flash",
       "supported_endpoints": [
         "/v1/responses"
       ],
@@ -105794,18 +106650,18 @@
     },
     "global.openai.gpt-5.6-sol": {
       "base_model": "gpt-5.6-sol",
-      "cache_creation_input_token_cost": 0.000005,
-      "cache_creation_input_token_cost_above_272k_tokens": 0.00001,
-      "cache_read_input_token_cost": 4e-7,
-      "cache_read_input_token_cost_above_272k_tokens": 8e-7,
-      "input_cost_per_token": 0.000004,
-      "input_cost_per_token_above_272k_tokens": 0.000008,
+      "cache_creation_input_token_cost": 0.00000625,
+      "cache_creation_input_token_cost_above_272k_tokens": 0.0000125,
+      "cache_read_input_token_cost": 5e-7,
+      "cache_read_input_token_cost_above_272k_tokens": 0.000001,
+      "input_cost_per_token": 0.000005,
+      "input_cost_per_token_above_272k_tokens": 0.00001,
       "max_input_tokens": 922000,
       "max_output_tokens": 131072,
       "max_tokens": 128000,
       "mode": "chat",
-      "output_cost_per_token": 0.00002,
-      "output_cost_per_token_above_272k_tokens": 0.00003,
+      "output_cost_per_token": 0.00003,
+      "output_cost_per_token_above_272k_tokens": 0.000045,
       "provider": "bedrock",
       "source": "https://aws.amazon.com/bedrock/pricing/",
       "supported_endpoints": [
@@ -106050,11 +106906,12 @@
       "input_cost_per_token_above_272k_tokens": 0.00004,
       "max_input_tokens": 922000,
       "max_output_tokens": 128000,
+      "max_tokens": 128000,
       "mode": "chat",
       "output_cost_per_token": 0.0001,
       "output_cost_per_token_above_272k_tokens": 0.00015,
       "provider": "bedrock",
-      "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-cyber.html",
+      "source": "https://aws.amazon.com/bedrock/pricing/",
       "supported_endpoints": [
         "/v1/chat/completions",
         "/v1/responses"
@@ -106066,14 +106923,50 @@
       "supported_output_modalities": [
         "text"
       ],
+      "supported_regions": [
+        "us-east-1",
+        "us-east-2",
+        "us-west-1",
+        "us-west-2",
+        "ca-central-1",
+        "ca-west-1",
+        "eu-central-1",
+        "eu-central-2",
+        "eu-north-1",
+        "eu-south-1",
+        "eu-south-2",
+        "eu-west-1",
+        "eu-west-2",
+        "eu-west-3",
+        "ap-east-2",
+        "ap-northeast-1",
+        "ap-northeast-2",
+        "ap-northeast-3",
+        "ap-south-1",
+        "ap-south-2",
+        "ap-southeast-1",
+        "ap-southeast-2",
+        "ap-southeast-3",
+        "ap-southeast-4",
+        "ap-southeast-5",
+        "ap-southeast-6",
+        "ap-southeast-7",
+        "il-central-1",
+        "af-south-1",
+        "sa-east-1",
+        "mx-central-1"
+      ],
+      "supports_audio_input": false,
+      "supports_audio_output": false,
       "supports_bedrock_converse_tool_result_images": false,
       "supports_bedrock_runtime_chat_completions_response_format": true,
-      "supports_function_calling": true,
+      "supports_function_calling": false,
       "supports_minimal_reasoning_effort": false,
       "supports_openai_prompt_cache_breakpoint": true,
+      "supports_prompt_caching": true,
       "supports_reasoning": true,
       "supports_sampling_params": false,
-      "supports_tool_choice": true,
+      "supports_tool_choice": false,
       "supports_vision": true,
       "supports_xhigh_reasoning_effort": true
     },
@@ -106333,11 +107226,12 @@
       "input_cost_per_token_above_272k_tokens": 2e-7,
       "max_input_tokens": 922000,
       "max_output_tokens": 128000,
+      "max_tokens": 128000,
       "mode": "chat",
       "output_cost_per_token": 5e-7,
       "output_cost_per_token_above_272k_tokens": 7.5e-7,
       "provider": "bedrock",
-      "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-6-luna.html",
+      "source": "https://aws.amazon.com/bedrock/pricing/",
       "supported_endpoints": [
         "/v1/chat/completions",
         "/v1/responses"
@@ -106349,13 +107243,50 @@
       "supported_output_modalities": [
         "text"
       ],
+      "supported_regions": [
+        "us-east-1",
+        "us-east-2",
+        "us-west-1",
+        "us-west-2",
+        "ca-central-1",
+        "ca-west-1",
+        "eu-central-1",
+        "eu-central-2",
+        "eu-north-1",
+        "eu-south-1",
+        "eu-south-2",
+        "eu-west-1",
+        "eu-west-2",
+        "eu-west-3",
+        "ap-east-2",
+        "ap-northeast-1",
+        "ap-northeast-2",
+        "ap-northeast-3",
+        "ap-south-1",
+        "ap-south-2",
+        "ap-southeast-1",
+        "ap-southeast-2",
+        "ap-southeast-3",
+        "ap-southeast-4",
+        "ap-southeast-5",
+        "ap-southeast-6",
+        "ap-southeast-7",
+        "il-central-1",
+        "af-south-1",
+        "sa-east-1",
+        "mx-central-1"
+      ],
+      "supports_audio_input": false,
+      "supports_audio_output": false,
       "supports_bedrock_converse_tool_result_images": false,
       "supports_bedrock_runtime_chat_completions_response_format": true,
-      "supports_function_calling": true,
+      "supports_function_calling": false,
       "supports_minimal_reasoning_effort": false,
+      "supports_prompt_caching": true,
       "supports_reasoning": true,
+      "supports_response_schema": true,
       "supports_sampling_params": false,
-      "supports_tool_choice": true,
+      "supports_tool_choice": false,
       "supports_vision": true,
       "supports_xhigh_reasoning_effort": true
     },
@@ -106369,11 +107300,12 @@
       "input_cost_per_token_above_272k_tokens": 0.000004,
       "max_input_tokens": 922000,
       "max_output_tokens": 128000,
+      "max_tokens": 128000,
       "mode": "chat",
       "output_cost_per_token": 0.00001,
       "output_cost_per_token_above_272k_tokens": 0.000015,
       "provider": "bedrock",
-      "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-6-sol.html",
+      "source": "https://aws.amazon.com/bedrock/pricing/",
       "supported_endpoints": [
         "/v1/chat/completions",
         "/v1/responses"
@@ -106385,13 +107317,50 @@
       "supported_output_modalities": [
         "text"
       ],
+      "supported_regions": [
+        "us-east-1",
+        "us-east-2",
+        "us-west-1",
+        "us-west-2",
+        "ca-central-1",
+        "ca-west-1",
+        "eu-central-1",
+        "eu-central-2",
+        "eu-north-1",
+        "eu-south-1",
+        "eu-south-2",
+        "eu-west-1",
+        "eu-west-2",
+        "eu-west-3",
+        "ap-east-2",
+        "ap-northeast-1",
+        "ap-northeast-2",
+        "ap-northeast-3",
+        "ap-south-1",
+        "ap-south-2",
+        "ap-southeast-1",
+        "ap-southeast-2",
+        "ap-southeast-3",
+        "ap-southeast-4",
+        "ap-southeast-5",
+        "ap-southeast-6",
+        "ap-southeast-7",
+        "il-central-1",
+        "af-south-1",
+        "sa-east-1",
+        "mx-central-1"
+      ],
+      "supports_audio_input": false,
+      "supports_audio_output": false,
       "supports_bedrock_converse_tool_result_images": false,
       "supports_bedrock_runtime_chat_completions_response_format": true,
-      "supports_function_calling": true,
+      "supports_function_calling": false,
       "supports_minimal_reasoning_effort": false,
+      "supports_prompt_caching": true,
       "supports_reasoning": true,
+      "supports_response_schema": true,
       "supports_sampling_params": false,
-      "supports_tool_choice": true,
+      "supports_tool_choice": false,
       "supports_vision": true,
       "supports_xhigh_reasoning_effort": true
     },
@@ -115361,19 +116330,6 @@
       "provider": "huggingface",
       "source": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct"
     },
-    "huggingface/amazon-bedrock/moonshotai/Kimi-K2.5": {
-      "base_model": "Kimi-K2.5",
-      "input_cost_per_token": 6e-7,
-      "max_input_tokens": 262144,
-      "max_tokens": 262144,
-      "mode": "chat",
-      "output_cost_per_token": 0.000003,
-      "provider": "huggingface",
-      "source": "https://huggingface.co/moonshotai/Kimi-K2.5",
-      "supports_function_calling": true,
-      "supports_tool_choice": true,
-      "supports_vision": true
-    },
     "huggingface/amazon-bedrock/moonshotai/Kimi-K3": {
       "base_model": "Kimi-K3",
       "input_cost_per_token": 0.000003,
@@ -115847,11 +116803,11 @@
     },
     "huggingface/cohere/deepseek-ai/DeepSeek-V4.1-Flash-1017": {
       "base_model": "DeepSeek-V4.1-Flash-1017",
-      "input_cost_per_token": 1.15e-7,
+      "input_cost_per_token": 4.5e-8,
       "max_input_tokens": 1048576,
       "max_tokens": 1048576,
       "mode": "chat",
-      "output_cost_per_token": 4e-7,
+      "output_cost_per_token": 2.7e-7,
       "provider": "huggingface",
       "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "supports_function_calling": true,
@@ -116126,19 +117082,6 @@
       "supports_tool_choice": true,
       "supports_vision": true
     },
-    "huggingface/coreweave/openai/gpt-oss-120b": {
-      "base_model": "gpt-oss-120b",
-      "input_cost_per_token": 3e-8,
-      "max_input_tokens": 131072,
-      "max_tokens": 131072,
-      "mode": "chat",
-      "output_cost_per_token": 1.7000000000000001e-7,
-      "provider": "huggingface",
-      "source": "https://huggingface.co/openai/gpt-oss-120b",
-      "supports_function_calling": true,
-      "supports_response_schema": true,
-      "supports_tool_choice": true
-    },
     "huggingface/coreweave/openai/gpt-oss-20b": {
       "base_model": "gpt-oss-20b",
       "input_cost_per_token": 3e-8,
@@ -116191,6 +117134,20 @@
       "supports_response_schema": true,
       "supports_tool_choice": true
     },
+    "huggingface/coreweave/zai-org/GLM-5.3-Flash": {
+      "base_model": "GLM-5.3-Flash",
+      "input_cost_per_token": 1.2e-7,
+      "max_input_tokens": 1048576,
+      "max_tokens": 1048576,
+      "mode": "chat",
+      "output_cost_per_token": 3.7999999999999996e-7,
+      "provider": "huggingface",
+      "source": "https://huggingface.co/zai-org/GLM-5.3-Flash",
+      "supports_function_calling": true,
+      "supports_response_schema": true,
+      "supports_tool_choice": true,
+      "supports_vision": true
+    },
     "huggingface/crusoe/deepseek-ai/DeepSeek-V4.1-Flash": {
       "base_model": "DeepSeek-V4.1-Flash",
       "input_cost_per_token": 2.117e-7,
@@ -116228,6 +117185,20 @@
       "output_cost_per_token": 4e-7,
       "provider": "huggingface",
       "source": "https://huggingface.co/google/gemma-4-31B-it",
+      "supports_function_calling": true,
+      "supports_response_schema": true,
+      "supports_tool_choice": true,
+      "supports_vision": true
+    },
+    "huggingface/crusoe/moonshotai/Kimi-K2.6": {
+      "base_model": "Kimi-K2.6",
+      "input_cost_per_token": 7e-7,
+      "max_input_tokens": 262144,
+      "max_tokens": 262144,
+      "mode": "chat",
+      "output_cost_per_token": 0.0000035,
+      "provider": "huggingface",
+      "source": "https://huggingface.co/moonshotai/Kimi-K2.6",
       "supports_function_calling": true,
       "supports_response_schema": true,
       "supports_tool_choice": true,
@@ -116287,20 +117258,6 @@
       "supports_tool_choice": true,
       "supports_vision": true
     },
-    "huggingface/decart/moonshotai/Kimi-K3.1-Pro": {
-      "base_model": "Kimi-K3.1-Pro",
-      "input_cost_per_token": 0.00000124,
-      "max_input_tokens": 1048576,
-      "max_tokens": 1048576,
-      "mode": "chat",
-      "output_cost_per_token": 0.0000062,
-      "provider": "huggingface",
-      "source": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
-      "supports_function_calling": true,
-      "supports_response_schema": true,
-      "supports_tool_choice": true,
-      "supports_vision": true
-    },
     "huggingface/decart/zai-org/GLM-5.3": {
       "base_model": "GLM-5.3",
       "input_cost_per_token": 5.6e-7,
@@ -116342,14 +117299,16 @@
     },
     "huggingface/deepinfra/Qwen/Qwen3-14B": {
       "base_model": "Qwen3-14B",
-      "input_cost_per_token": 1.8e-7,
+      "input_cost_per_token": 1.2e-7,
       "max_input_tokens": 40960,
       "max_tokens": 40960,
       "mode": "chat",
-      "output_cost_per_token": 3.6e-7,
+      "output_cost_per_token": 2.4e-7,
       "provider": "huggingface",
       "source": "https://huggingface.co/Qwen/Qwen3-14B",
-      "supports_response_schema": true
+      "supports_function_calling": true,
+      "supports_response_schema": true,
+      "supports_tool_choice": true
     },
     "huggingface/deepinfra/Qwen/Qwen3-235B-A22B-Instruct-2507": {
       "base_model": "Qwen3-235B-A22B-Instruct-2507",
@@ -116591,19 +117550,6 @@
       "source": "https://huggingface.co/deepseek-ai/DeepSeek-R1-0528",
       "supports_response_schema": true
     },
-    "huggingface/deepinfra/deepseek-ai/DeepSeek-V3": {
-      "base_model": "DeepSeek-V3",
-      "input_cost_per_token": 3.2e-7,
-      "max_input_tokens": 163840,
-      "max_tokens": 163840,
-      "mode": "chat",
-      "output_cost_per_token": 8.9e-7,
-      "provider": "huggingface",
-      "source": "https://huggingface.co/deepseek-ai/DeepSeek-V3",
-      "supports_function_calling": true,
-      "supports_response_schema": true,
-      "supports_tool_choice": true
-    },
     "huggingface/deepinfra/deepseek-ai/DeepSeek-V3.1": {
       "base_model": "DeepSeek-V3.1",
       "input_cost_per_token": 2.5e-7,
@@ -116792,18 +117738,6 @@
       "supports_tool_choice": true,
       "supports_vision": true
     },
-    "huggingface/deepinfra/ibm-granite/granite-4.2-8b": {
-      "base_model": "granite-4.2-8b",
-      "input_cost_per_token": 6e-8,
-      "max_input_tokens": 131072,
-      "max_tokens": 131072,
-      "mode": "chat",
-      "output_cost_per_token": 2.5e-7,
-      "provider": "huggingface",
-      "source": "https://huggingface.co/ibm-granite/granite-4.2-8b",
-      "supports_function_calling": true,
-      "supports_tool_choice": true
-    },
     "huggingface/deepinfra/inclusionAI/Ling-3.0-flash": {
       "base_model": "Ling-3.0-flash",
       "input_cost_per_token": 6e-8,
@@ -116915,20 +117849,6 @@
       "source": "https://huggingface.co/microsoft/phi-4",
       "supports_response_schema": true
     },
-    "huggingface/deepinfra/moonshotai/Kimi-K2.6": {
-      "base_model": "Kimi-K2.6",
-      "input_cost_per_token": 7.5e-7,
-      "max_input_tokens": 262144,
-      "max_tokens": 262144,
-      "mode": "chat",
-      "output_cost_per_token": 0.0000035,
-      "provider": "huggingface",
-      "source": "https://huggingface.co/moonshotai/Kimi-K2.6",
-      "supports_function_calling": true,
-      "supports_response_schema": true,
-      "supports_tool_choice": true,
-      "supports_vision": true
-    },
     "huggingface/deepinfra/moonshotai/Kimi-K3": {
       "base_model": "Kimi-K3",
       "input_cost_per_token": 0.00000285,
@@ -117010,6 +117930,19 @@
       "supports_tool_choice": true,
       "supports_vision": true
     },
+    "huggingface/deepinfra/openai/gpt-oss-120b": {
+      "base_model": "gpt-oss-120b",
+      "input_cost_per_token": 3.6999999999999994e-8,
+      "max_input_tokens": 131072,
+      "max_tokens": 131072,
+      "mode": "chat",
+      "output_cost_per_token": 1.7000000000000001e-7,
+      "provider": "huggingface",
+      "source": "https://huggingface.co/openai/gpt-oss-120b",
+      "supports_function_calling": true,
+      "supports_response_schema": true,
+      "supports_tool_choice": true
+    },
     "huggingface/deepinfra/openai/gpt-oss-20b": {
       "base_model": "gpt-oss-20b",
       "input_cost_per_token": 3e-8,
@@ -117060,7 +117993,9 @@
       "output_cost_per_token": 3e-7,
       "provider": "huggingface",
       "source": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "supports_function_calling": true,
       "supports_response_schema": true,
+      "supports_tool_choice": true,
       "supports_vision": true
     },
     "huggingface/deepinfra/thinkingmachines/Inkling-2-Small": {
@@ -117143,11 +118078,11 @@
     },
     "huggingface/deepinfra/zai-org/GLM-5.3-Flash": {
       "base_model": "GLM-5.3-Flash",
-      "input_cost_per_token": 9e-8,
+      "input_cost_per_token": 1.5e-7,
       "max_input_tokens": 1048576,
       "max_tokens": 1048576,
       "mode": "chat",
-      "output_cost_per_token": 3e-7,
+      "output_cost_per_token": 5e-7,
       "provider": "huggingface",
       "source": "https://huggingface.co/zai-org/GLM-5.3-Flash",
       "supports_function_calling": true,
@@ -117181,19 +118116,6 @@
       "supports_response_schema": true,
       "supports_tool_choice": true,
       "supports_vision": true
-    },
-    "huggingface/digitalocean/deepseek-ai/DeepSeek-V4-Flash-0731": {
-      "base_model": "DeepSeek-V4-Flash-0731",
-      "input_cost_per_token": 1.19e-7,
-      "max_input_tokens": 1048576,
-      "max_tokens": 1048576,
-      "mode": "chat",
-      "output_cost_per_token": 2.38e-7,
-      "provider": "huggingface",
-      "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731",
-      "supports_function_calling": true,
-      "supports_response_schema": true,
-      "supports_tool_choice": true
     },
     "huggingface/digitalocean/deepseek-ai/DeepSeek-V4-Pro-0813": {
       "base_model": "DeepSeek-V4-Pro-0813",
@@ -117259,6 +118181,20 @@
       "output_cost_per_token": 0.000012949999999999998,
       "provider": "huggingface",
       "source": "https://huggingface.co/moonshotai/Kimi-K3",
+      "supports_function_calling": true,
+      "supports_response_schema": true,
+      "supports_tool_choice": true,
+      "supports_vision": true
+    },
+    "huggingface/digitalocean/moonshotai/Kimi-K3.1-Pro": {
+      "base_model": "Kimi-K3.1-Pro",
+      "input_cost_per_token": 0.0000018999999999999998,
+      "max_input_tokens": 1048576,
+      "max_tokens": 1048576,
+      "mode": "chat",
+      "output_cost_per_token": 0.000009499999999999999,
+      "provider": "huggingface",
+      "source": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
       "supports_function_calling": true,
       "supports_response_schema": true,
       "supports_tool_choice": true,
@@ -117398,29 +118334,20 @@
       "provider": "huggingface",
       "source": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
       "supports_function_calling": true,
+      "supports_response_schema": true,
       "supports_tool_choice": true
     },
     "huggingface/featherless-ai/XiaomiMiMo/MiMo-V2.6-Flash-RL": {
       "base_model": "MiMo-V2.6-Flash-RL",
-      "input_cost_per_token": 1.5e-7,
+      "input_cost_per_token": 6.25e-8,
       "max_input_tokens": 1048576,
       "max_tokens": 1048576,
       "mode": "chat",
-      "output_cost_per_token": 4.8e-7,
+      "output_cost_per_token": 2e-7,
       "provider": "huggingface",
       "source": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL",
       "supports_function_calling": true,
       "supports_tool_choice": true
-    },
-    "huggingface/featherless-ai/deepseek-ai/DeepSeek-R1-0528": {
-      "base_model": "DeepSeek-R1-0528",
-      "input_cost_per_token": 0.000001,
-      "max_input_tokens": 131072,
-      "max_tokens": 131072,
-      "mode": "chat",
-      "output_cost_per_token": 0.000002625,
-      "provider": "huggingface",
-      "source": "https://huggingface.co/deepseek-ai/DeepSeek-R1-0528"
     },
     "huggingface/featherless-ai/deepseek-ai/DeepSeek-V3.2": {
       "base_model": "DeepSeek-V3.2",
@@ -117472,16 +118399,6 @@
       "supports_tool_choice": true,
       "supports_vision": true
     },
-    "huggingface/featherless-ai/tngtech/DeepSeek-TNG-R1T2-Chimera": {
-      "base_model": "DeepSeek-TNG-R1T2-Chimera",
-      "input_cost_per_token": 0.000001,
-      "max_input_tokens": 131072,
-      "max_tokens": 131072,
-      "mode": "chat",
-      "output_cost_per_token": 0.000002625,
-      "provider": "huggingface",
-      "source": "https://huggingface.co/tngtech/DeepSeek-TNG-R1T2-Chimera"
-    },
     "huggingface/featherless-ai/zai-org/GLM-5.2": {
       "base_model": "GLM-5.2",
       "input_cost_per_token": 8.399999999999999e-7,
@@ -117505,6 +118422,20 @@
       "source": "https://huggingface.co/zai-org/GLM-5.3",
       "supports_function_calling": true,
       "supports_tool_choice": true
+    },
+    "huggingface/fireworks-ai/MiniMaxAI/MiniMax-M3.1-Flash": {
+      "base_model": "MiniMax-M3.1-Flash",
+      "input_cost_per_token": 1.5e-7,
+      "max_input_tokens": 1048576,
+      "max_tokens": 1048576,
+      "mode": "chat",
+      "output_cost_per_token": 6e-7,
+      "provider": "huggingface",
+      "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
+      "supports_function_calling": true,
+      "supports_response_schema": true,
+      "supports_tool_choice": true,
+      "supports_vision": true
     },
     "huggingface/fireworks-ai/Qwen/Qwen3.8-2.4T-A95B": {
       "base_model": "Qwen3.8-2.4T-A95B",
@@ -117839,11 +118770,11 @@
     },
     "huggingface/inceptron/deepseek-ai/DeepSeek-V4.1-Flash-1017": {
       "base_model": "DeepSeek-V4.1-Flash-1017",
-      "input_cost_per_token": 1.2e-7,
+      "input_cost_per_token": 1.7000000000000001e-7,
       "max_input_tokens": 1048576,
       "max_tokens": 1048576,
       "mode": "chat",
-      "output_cost_per_token": 5e-7,
+      "output_cost_per_token": 8e-7,
       "provider": "huggingface",
       "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "supports_function_calling": true,
@@ -117853,11 +118784,11 @@
     },
     "huggingface/inceptron/moonshotai/Kimi-K2.6": {
       "base_model": "Kimi-K2.6",
-      "input_cost_per_token": 6.63e-7,
+      "input_cost_per_token": 6.824999999999999e-7,
       "max_input_tokens": 262144,
       "max_tokens": 262144,
       "mode": "chat",
-      "output_cost_per_token": 0.00000333,
+      "output_cost_per_token": 0.0000036,
       "provider": "huggingface",
       "source": "https://huggingface.co/moonshotai/Kimi-K2.6",
       "supports_function_calling": true,
@@ -117907,11 +118838,11 @@
     },
     "huggingface/inferact-vllm/MiniMaxAI/MiniMax-M3.1-Flash": {
       "base_model": "MiniMax-M3.1-Flash",
-      "input_cost_per_token": 1.0999999999999999e-7,
+      "input_cost_per_token": 1.35e-7,
       "max_input_tokens": 1048576,
       "max_tokens": 1048576,
       "mode": "chat",
-      "output_cost_per_token": 4.3999999999999997e-7,
+      "output_cost_per_token": 5.4e-7,
       "provider": "huggingface",
       "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
       "supports_function_calling": true,
@@ -118151,11 +119082,11 @@
     },
     "huggingface/makora/XiaomiMiMo/MiMo-V2.6-Flash-RL": {
       "base_model": "MiMo-V2.6-Flash-RL",
-      "input_cost_per_token": 1.4e-7,
+      "input_cost_per_token": 1.5e-7,
       "max_input_tokens": 1048576,
       "max_tokens": 1048576,
       "mode": "chat",
-      "output_cost_per_token": 2.8e-7,
+      "output_cost_per_token": 3.5e-7,
       "provider": "huggingface",
       "source": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL",
       "supports_function_calling": true,
@@ -118206,7 +119137,7 @@
     },
     "huggingface/makora/moonshotai/Kimi-K3": {
       "base_model": "Kimi-K3",
-      "input_cost_per_token": 9e-7,
+      "input_cost_per_token": 0.0000012,
       "max_input_tokens": 1048576,
       "max_tokens": 1048576,
       "mode": "chat",
@@ -118345,6 +119276,19 @@
       "supports_response_schema": true,
       "supports_tool_choice": true,
       "supports_vision": true
+    },
+    "huggingface/mancer/openai/gpt-oss-120b": {
+      "base_model": "gpt-oss-120b",
+      "input_cost_per_token": 8.500000000000001e-8,
+      "max_input_tokens": 131072,
+      "max_tokens": 131072,
+      "mode": "chat",
+      "output_cost_per_token": 3.75e-7,
+      "provider": "huggingface",
+      "source": "https://huggingface.co/openai/gpt-oss-120b",
+      "supports_function_calling": true,
+      "supports_response_schema": true,
+      "supports_tool_choice": true
     },
     "huggingface/mancer/zai-org/GLM-4.7": {
       "base_model": "GLM-4.7",
@@ -118563,102 +119507,6 @@
       "supports_tool_choice": true,
       "supports_vision": true
     },
-    "huggingface/modelrun/MiniMaxAI/MiniMax-M3.1-Flash": {
-      "base_model": "MiniMax-M3.1-Flash",
-      "input_cost_per_token": 1.35e-7,
-      "max_input_tokens": 1048576,
-      "max_tokens": 1048576,
-      "mode": "chat",
-      "output_cost_per_token": 5.4e-7,
-      "provider": "huggingface",
-      "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
-      "supports_function_calling": true,
-      "supports_response_schema": true,
-      "supports_tool_choice": true,
-      "supports_vision": true
-    },
-    "huggingface/modelrun/Qwen/Qwen3.8-27B": {
-      "base_model": "Qwen3.8-27B",
-      "input_cost_per_token": 2e-7,
-      "max_input_tokens": 262144,
-      "max_tokens": 262144,
-      "mode": "chat",
-      "output_cost_per_token": 0.0000024999999999999998,
-      "provider": "huggingface",
-      "source": "https://huggingface.co/Qwen/Qwen3.8-27B",
-      "supports_function_calling": true,
-      "supports_response_schema": true,
-      "supports_tool_choice": true,
-      "supports_vision": true
-    },
-    "huggingface/modelrun/deepseek-ai/DeepSeek-V4.1-Flash-1017": {
-      "base_model": "DeepSeek-V4.1-Flash-1017",
-      "input_cost_per_token": 1e-7,
-      "max_input_tokens": 1048576,
-      "max_tokens": 1048576,
-      "mode": "chat",
-      "output_cost_per_token": 5e-7,
-      "provider": "huggingface",
-      "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-      "supports_function_calling": true,
-      "supports_response_schema": true,
-      "supports_tool_choice": true,
-      "supports_vision": true
-    },
-    "huggingface/modelrun/google/gemma-4-31B-it": {
-      "base_model": "gemma-4-31B-it",
-      "input_cost_per_token": 1.25e-7,
-      "max_input_tokens": 262144,
-      "max_tokens": 262144,
-      "mode": "chat",
-      "output_cost_per_token": 3.4000000000000003e-7,
-      "provider": "huggingface",
-      "source": "https://huggingface.co/google/gemma-4-31B-it",
-      "supports_function_calling": true,
-      "supports_response_schema": true,
-      "supports_tool_choice": true,
-      "supports_vision": true
-    },
-    "huggingface/modelrun/meta-models/Muse-Glimmer-30B": {
-      "base_model": "Muse-Glimmer-30B",
-      "input_cost_per_token": 2.5e-7,
-      "max_input_tokens": 131072,
-      "max_tokens": 131072,
-      "mode": "chat",
-      "output_cost_per_token": 0.0000011,
-      "provider": "huggingface",
-      "source": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
-      "supports_function_calling": true,
-      "supports_response_schema": true,
-      "supports_tool_choice": true,
-      "supports_vision": true
-    },
-    "huggingface/modelrun/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16": {
-      "base_model": "NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
-      "input_cost_per_token": 5e-8,
-      "max_input_tokens": 1048576,
-      "max_tokens": 1048576,
-      "mode": "chat",
-      "output_cost_per_token": 1.6e-7,
-      "provider": "huggingface",
-      "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
-      "supports_function_calling": true,
-      "supports_response_schema": true,
-      "supports_tool_choice": true
-    },
-    "huggingface/modelrun/zai-org/GLM-5.3": {
-      "base_model": "GLM-5.3",
-      "input_cost_per_token": 6e-7,
-      "max_input_tokens": 1048576,
-      "max_tokens": 1048576,
-      "mode": "chat",
-      "output_cost_per_token": 0.0000018,
-      "provider": "huggingface",
-      "source": "https://huggingface.co/zai-org/GLM-5.3",
-      "supports_function_calling": true,
-      "supports_response_schema": true,
-      "supports_tool_choice": true
-    },
     "huggingface/morph/Amazon-FMR/Ergo": {
       "base_model": "Ergo",
       "input_cost_per_token": 0.000001,
@@ -118688,11 +119536,11 @@
     },
     "huggingface/morph/moonshotai/Kimi-K3.1-Pro": {
       "base_model": "Kimi-K3.1-Pro",
-      "input_cost_per_token": 0.000001375,
+      "input_cost_per_token": 0.000001306,
       "max_input_tokens": 1048576,
       "max_tokens": 1048576,
       "mode": "chat",
-      "output_cost_per_token": 0.000009,
+      "output_cost_per_token": 0.000008550000000000001,
       "provider": "huggingface",
       "source": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
       "supports_function_calling": true,
@@ -118857,20 +119705,6 @@
       "provider": "huggingface",
       "source": "https://huggingface.co/google/gemma-3-27b-it",
       "supports_response_schema": true,
-      "supports_vision": true
-    },
-    "huggingface/nebius/meta-models/Muse-Spark-Open-816B-A42B": {
-      "base_model": "Muse-Spark-Open-816B-A42B",
-      "input_cost_per_token": 0.0000012499999999999999,
-      "max_input_tokens": 1048576,
-      "max_tokens": 1048576,
-      "mode": "chat",
-      "output_cost_per_token": 0.00000425,
-      "provider": "huggingface",
-      "source": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B",
-      "supports_function_calling": true,
-      "supports_response_schema": true,
-      "supports_tool_choice": true,
       "supports_vision": true
     },
     "huggingface/nebius/moonshotai/Kimi-K3": {
@@ -119646,6 +120480,20 @@
       "supports_response_schema": true,
       "supports_tool_choice": true
     },
+    "huggingface/pearl-research/deepseek-ai/DeepSeek-V4.1-Flash": {
+      "base_model": "DeepSeek-V4.1-Flash",
+      "input_cost_per_token": 5e-8,
+      "max_input_tokens": 1048576,
+      "max_tokens": 1048576,
+      "mode": "chat",
+      "output_cost_per_token": 3e-7,
+      "provider": "huggingface",
+      "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
+      "supports_function_calling": true,
+      "supports_response_schema": true,
+      "supports_tool_choice": true,
+      "supports_vision": true
+    },
     "huggingface/pearl-research/deepseek-ai/DeepSeek-V4.1-Flash-1017": {
       "base_model": "DeepSeek-V4.1-Flash-1017",
       "input_cost_per_token": 6e-8,
@@ -119744,11 +120592,11 @@
     },
     "huggingface/primeintellect/Qwen/Qwen3.6-35B-A3B": {
       "base_model": "Qwen3.6-35B-A3B",
-      "input_cost_per_token": 1.11e-7,
+      "input_cost_per_token": 1.16e-7,
       "max_input_tokens": 262144,
       "max_tokens": 262144,
       "mode": "chat",
-      "output_cost_per_token": 8.329999999999999e-7,
+      "output_cost_per_token": 8.669999999999999e-7,
       "provider": "huggingface",
       "source": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B",
       "supports_function_calling": true,
@@ -119786,11 +120634,11 @@
     },
     "huggingface/primeintellect/google/gemma-4-26B-A4B-it": {
       "base_model": "gemma-4-26B-A4B-it",
-      "input_cost_per_token": 7.399999999999999e-8,
+      "input_cost_per_token": 1e-7,
       "max_input_tokens": 262144,
       "max_tokens": 262144,
       "mode": "chat",
-      "output_cost_per_token": 2.66e-7,
+      "output_cost_per_token": 3.6e-7,
       "provider": "huggingface",
       "source": "https://huggingface.co/google/gemma-4-26B-A4B-it",
       "supports_function_calling": true,
@@ -119814,11 +120662,11 @@
     },
     "huggingface/primeintellect/openai/gpt-oss-120b": {
       "base_model": "gpt-oss-120b",
-      "input_cost_per_token": 3.5e-7,
+      "input_cost_per_token": 3.41e-7,
       "max_input_tokens": 131072,
       "max_tokens": 131072,
       "mode": "chat",
-      "output_cost_per_token": 7.5e-7,
+      "output_cost_per_token": 7.31e-7,
       "provider": "huggingface",
       "source": "https://huggingface.co/openai/gpt-oss-120b",
       "supports_function_calling": true,
@@ -119827,11 +120675,11 @@
     },
     "huggingface/primeintellect/openai/gpt-oss-20b": {
       "base_model": "gpt-oss-20b",
-      "input_cost_per_token": 1.94e-7,
+      "input_cost_per_token": 2e-7,
       "max_input_tokens": 131072,
       "max_tokens": 131072,
       "mode": "chat",
-      "output_cost_per_token": 2.9099999999999995e-7,
+      "output_cost_per_token": 3e-7,
       "provider": "huggingface",
       "source": "https://huggingface.co/openai/gpt-oss-20b",
       "supports_function_calling": true,
@@ -119965,11 +120813,11 @@
     },
     "huggingface/reka/zai-org/GLM-5.3": {
       "base_model": "GLM-5.3",
-      "input_cost_per_token": 0.0000014,
+      "input_cost_per_token": 7.5e-7,
       "max_input_tokens": 1048576,
       "max_tokens": 1048576,
       "mode": "chat",
-      "output_cost_per_token": 0.0000044,
+      "output_cost_per_token": 0.000003,
       "provider": "huggingface",
       "source": "https://huggingface.co/zai-org/GLM-5.3",
       "supports_function_calling": true,
@@ -120016,11 +120864,11 @@
     },
     "huggingface/relace/deepseek-ai/DeepSeek-V4-Pro": {
       "base_model": "DeepSeek-V4-Pro",
-      "input_cost_per_token": 8.881879999999999e-7,
+      "input_cost_per_token": 8.9e-7,
       "max_input_tokens": 1048576,
       "max_tokens": 1048576,
       "mode": "chat",
-      "output_cost_per_token": 0.0000015082,
+      "output_cost_per_token": 0.0000015069,
       "provider": "huggingface",
       "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro",
       "supports_function_calling": true,
@@ -120028,7 +120876,7 @@
     },
     "huggingface/relace/deepseek-ai/DeepSeek-V4-Pro-0813": {
       "base_model": "DeepSeek-V4-Pro-0813",
-      "input_cost_per_token": 2.475e-7,
+      "input_cost_per_token": 2.891e-7,
       "max_input_tokens": 1048576,
       "max_tokens": 1048576,
       "mode": "chat",
@@ -120075,6 +120923,19 @@
       "output_cost_per_token": 0.0000122894,
       "provider": "huggingface",
       "source": "https://huggingface.co/moonshotai/Kimi-K3",
+      "supports_function_calling": true,
+      "supports_tool_choice": true,
+      "supports_vision": true
+    },
+    "huggingface/relace/moonshotai/Kimi-K3.1-Pro": {
+      "base_model": "Kimi-K3.1-Pro",
+      "input_cost_per_token": 2.403e-7,
+      "max_input_tokens": 1048576,
+      "max_tokens": 1048576,
+      "mode": "chat",
+      "output_cost_per_token": 0.0000081523,
+      "provider": "huggingface",
+      "source": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
       "supports_function_calling": true,
       "supports_tool_choice": true,
       "supports_vision": true
@@ -120321,19 +121182,6 @@
       "supports_tool_choice": true,
       "supports_vision": true
     },
-    "huggingface/sambanova/google/gemma-4-31B-it": {
-      "base_model": "gemma-4-31B-it",
-      "input_cost_per_token": 3.7999999999999996e-7,
-      "max_input_tokens": 131072,
-      "max_tokens": 131072,
-      "mode": "chat",
-      "output_cost_per_token": 0.0000011499999999999998,
-      "provider": "huggingface",
-      "source": "https://huggingface.co/google/gemma-4-31B-it",
-      "supports_function_calling": true,
-      "supports_tool_choice": true,
-      "supports_vision": true
-    },
     "huggingface/sambanova/openai/gpt-oss-120b": {
       "base_model": "gpt-oss-120b",
       "input_cost_per_token": 1.4e-7,
@@ -120400,11 +121248,11 @@
     },
     "huggingface/tenstorrent/deepseek-ai/DeepSeek-V4.1-Flash-1017": {
       "base_model": "DeepSeek-V4.1-Flash-1017",
-      "input_cost_per_token": 5.3999999999999994e-8,
+      "input_cost_per_token": 5.0999999999999993e-8,
       "max_input_tokens": 1048576,
       "max_tokens": 1048576,
       "mode": "chat",
-      "output_cost_per_token": 3e-7,
+      "output_cost_per_token": 2.5e-7,
       "provider": "huggingface",
       "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "supports_function_calling": true,
@@ -120695,19 +121543,6 @@
       "supports_response_schema": true,
       "supports_tool_choice": true
     },
-    "huggingface/venice/Qwen/Qwen3-Coder-480B-A35B-Instruct": {
-      "base_model": "Qwen3-Coder-480B-A35B-Instruct",
-      "input_cost_per_token": 3.5e-7,
-      "max_input_tokens": 256000,
-      "max_tokens": 256000,
-      "mode": "chat",
-      "output_cost_per_token": 0.0000015,
-      "provider": "huggingface",
-      "source": "https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct",
-      "supports_function_calling": true,
-      "supports_response_schema": true,
-      "supports_tool_choice": true
-    },
     "huggingface/venice/Qwen/Qwen3-VL-235B-A22B-Instruct": {
       "base_model": "Qwen3-VL-235B-A22B-Instruct",
       "input_cost_per_token": 2.0999999999999997e-7,
@@ -120839,19 +121674,6 @@
       "supports_response_schema": true,
       "supports_tool_choice": true
     },
-    "huggingface/venice/deepseek-ai/DeepSeek-V4-Pro": {
-      "base_model": "DeepSeek-V4-Pro",
-      "input_cost_per_token": 0.0000016499999999999999,
-      "max_input_tokens": 1000000,
-      "max_tokens": 1000000,
-      "mode": "chat",
-      "output_cost_per_token": 0.000003301,
-      "provider": "huggingface",
-      "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro",
-      "supports_function_calling": true,
-      "supports_response_schema": true,
-      "supports_tool_choice": true
-    },
     "huggingface/venice/deepseek-ai/DeepSeek-V4-Pro-0813": {
       "base_model": "DeepSeek-V4-Pro-0813",
       "input_cost_per_token": 0.0000016499999999999999,
@@ -120926,20 +121748,6 @@
       "output_cost_per_token": 3.6e-7,
       "provider": "huggingface",
       "source": "https://huggingface.co/google/gemma-4-31B-it",
-      "supports_function_calling": true,
-      "supports_response_schema": true,
-      "supports_tool_choice": true,
-      "supports_vision": true
-    },
-    "huggingface/venice/moonshotai/Kimi-K2.6": {
-      "base_model": "Kimi-K2.6",
-      "input_cost_per_token": 7.5e-7,
-      "max_input_tokens": 256000,
-      "max_tokens": 256000,
-      "mode": "chat",
-      "output_cost_per_token": 0.0000035,
-      "provider": "huggingface",
-      "source": "https://huggingface.co/moonshotai/Kimi-K2.6",
       "supports_function_calling": true,
       "supports_response_schema": true,
       "supports_tool_choice": true,
@@ -121062,20 +121870,6 @@
       "supports_tool_choice": true,
       "supports_vision": true
     },
-    "huggingface/wafer/MiniMaxAI/MiniMax-M3.1-Flash": {
-      "base_model": "MiniMax-M3.1-Flash",
-      "input_cost_per_token": 1.35e-7,
-      "max_input_tokens": 1048576,
-      "max_tokens": 1048576,
-      "mode": "chat",
-      "output_cost_per_token": 5.4e-7,
-      "provider": "huggingface",
-      "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
-      "supports_function_calling": true,
-      "supports_response_schema": true,
-      "supports_tool_choice": true,
-      "supports_vision": true
-    },
     "huggingface/wafer/Qwen/Qwen3.8-27B": {
       "base_model": "Qwen3.8-27B",
       "input_cost_per_token": 6e-8,
@@ -121090,26 +121884,13 @@
       "supports_tool_choice": true,
       "supports_vision": true
     },
-    "huggingface/wafer/deepseek-ai/DeepSeek-V4-Flash": {
-      "base_model": "DeepSeek-V4-Flash",
-      "input_cost_per_token": 1.2e-7,
-      "max_input_tokens": 1048576,
-      "max_tokens": 1048576,
-      "mode": "chat",
-      "output_cost_per_token": 1.7000000000000001e-7,
-      "provider": "huggingface",
-      "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash",
-      "supports_function_calling": true,
-      "supports_response_schema": true,
-      "supports_tool_choice": true
-    },
     "huggingface/wafer/deepseek-ai/DeepSeek-V4-Flash-0731": {
       "base_model": "DeepSeek-V4-Flash-0731",
-      "input_cost_per_token": 1.3e-7,
+      "input_cost_per_token": 4.58e-8,
       "max_input_tokens": 1048576,
       "max_tokens": 1048576,
       "mode": "chat",
-      "output_cost_per_token": 2.3e-7,
+      "output_cost_per_token": 2.7e-7,
       "provider": "huggingface",
       "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731",
       "supports_function_calling": true,
@@ -121118,7 +121899,7 @@
     },
     "huggingface/wafer/deepseek-ai/DeepSeek-V4-Pro-0813": {
       "base_model": "DeepSeek-V4-Pro-0813",
-      "input_cost_per_token": 2.75e-7,
+      "input_cost_per_token": 8e-7,
       "max_input_tokens": 1048576,
       "max_tokens": 1048576,
       "mode": "chat",
@@ -121131,7 +121912,7 @@
     },
     "huggingface/wafer/deepseek-ai/DeepSeek-V4.1-Flash": {
       "base_model": "DeepSeek-V4.1-Flash",
-      "input_cost_per_token": 5.0999999999999993e-8,
+      "input_cost_per_token": 5.05e-8,
       "max_input_tokens": 1048576,
       "max_tokens": 1048576,
       "mode": "chat",
@@ -127604,6 +128385,8 @@
     "mistral/mistral-medium-2604": {
       "base_model": "mistral-medium",
       "cache_read_input_token_cost": 1.5e-7,
+      "deprecation_date": "2027-04-30",
+      "deprecation_source": "https://docs.mistral.ai/getting-started/models/models_overview",
       "input_cost_per_token": 0.0000015,
       "max_input_tokens": 262144,
       "max_output_tokens": 262144,
@@ -127615,6 +128398,7 @@
         "high"
       ],
       "source": "https://docs.mistral.ai/models/model-cards/mistral-medium-3-5-26-04",
+      "successor_model": "mistral/mistral-large-4",
       "supports_assistant_prefill": true,
       "supports_function_calling": true,
       "supports_reasoning": true,
@@ -127670,6 +128454,8 @@
     "mistral/mistral-medium-3.5": {
       "base_model": "mistral-medium-3.5",
       "cache_read_input_token_cost": 1.5e-7,
+      "deprecation_date": "2027-04-30",
+      "deprecation_source": "https://docs.mistral.ai/getting-started/models/models_overview",
       "input_cost_per_token": 0.0000015,
       "max_input_tokens": 262144,
       "max_output_tokens": 262144,
@@ -127681,6 +128467,7 @@
         "high"
       ],
       "source": "https://docs.mistral.ai/models/model-cards/mistral-medium-3-5-26-04",
+      "successor_model": "mistral/mistral-large-4",
       "supports_assistant_prefill": true,
       "supports_function_calling": true,
       "supports_reasoning": true,
@@ -128049,10 +128836,13 @@
     },
     "mistral/voxtral-mini-realtime-2602": {
       "base_model": "voxtral-mini-realtime",
+      "deprecation_date": "2027-04-30",
+      "deprecation_source": "https://docs.mistral.ai/getting-started/models/models_overview",
       "input_cost_per_second": 0.0001,
       "mode": "audio_transcription",
       "provider": "mistral",
       "source": "https://docs.mistral.ai/models/model-cards/voxtral-mini-transcribe-realtime-26-02",
+      "successor_model": "mistral/voxtral-mini-transcribe-realtime-3-0",
       "supported_endpoints": [
         "/v1/audio/transcriptions"
       ],
@@ -135423,16 +136213,6 @@
       "supports_reasoning": true,
       "supports_vision": true
     },
-    "opencode-go/glm-5.1": {
-      "base_model": "glm-5.1",
-      "cache_creation_input_token_cost": 0,
-      "cache_read_input_token_cost": 2.6e-7,
-      "input_cost_per_token": 0.0000014,
-      "mode": "chat",
-      "output_cost_per_token": 0.0000044,
-      "provider": "opencode-go",
-      "source": "https://opencode.ai/docs/go/"
-    },
     "opencode-go/glm-5.2": {
       "base_model": "glm-5.2",
       "cache_read_input_token_cost": 2.6e-7,
@@ -135991,11 +136771,11 @@
       "supports_reasoning": true,
       "supports_vision": true
     },
-    "opencode-zen/beam-free": {
-      "base_model": "beam-free",
+    "opencode-zen/bge-m3": {
+      "base_model": "bge-m3",
       "cache_creation_input_token_cost": 0,
       "cache_read_input_token_cost": 0,
-      "input_cost_per_token": 0,
+      "input_cost_per_token": 1e-8,
       "mode": "chat",
       "output_cost_per_token": 0,
       "provider": "opencode-zen",
@@ -136162,13 +136942,43 @@
       "provider": "opencode-zen",
       "source": "https://opencode.ai/docs/zen/"
     },
+    "opencode-zen/codestral-embed": {
+      "base_model": "codestral-embed",
+      "cache_creation_input_token_cost": 0,
+      "cache_read_input_token_cost": 0,
+      "input_cost_per_token": 1.5e-7,
+      "mode": "chat",
+      "output_cost_per_token": 0,
+      "provider": "opencode-zen",
+      "source": "https://opencode.ai/docs/zen/"
+    },
+    "opencode-zen/cohere-embed-v5-fast": {
+      "base_model": "cohere-embed-v5-fast",
+      "cache_creation_input_token_cost": 0,
+      "cache_read_input_token_cost": 0,
+      "input_cost_per_token": 8e-8,
+      "mode": "chat",
+      "output_cost_per_token": 0,
+      "provider": "opencode-zen",
+      "source": "https://opencode.ai/docs/zen/"
+    },
+    "opencode-zen/cohere-embed-v5-pro": {
+      "base_model": "cohere-embed-v5-pro",
+      "cache_creation_input_token_cost": 0,
+      "cache_read_input_token_cost": 0,
+      "input_cost_per_token": 1.2e-7,
+      "mode": "chat",
+      "output_cost_per_token": 0,
+      "provider": "opencode-zen",
+      "source": "https://opencode.ai/docs/zen/"
+    },
     "opencode-zen/deepseek-v4.1-flash": {
       "base_model": "deepseek-v4.1-flash",
       "cache_creation_input_token_cost": 0,
-      "cache_read_input_token_cost": 6e-9,
-      "input_cost_per_token": 3e-7,
+      "cache_read_input_token_cost": 2.4e-9,
+      "input_cost_per_token": 1.2e-7,
       "mode": "chat",
-      "output_cost_per_token": 0.0000012,
+      "output_cost_per_token": 4.8e-7,
       "provider": "opencode-zen",
       "source": "https://opencode.ai/docs/zen/"
     },
@@ -136189,26 +136999,6 @@
       "input_cost_per_token": 0,
       "mode": "chat",
       "output_cost_per_token": 0,
-      "provider": "opencode-zen",
-      "source": "https://opencode.ai/docs/zen/"
-    },
-    "opencode-zen/gemini-3-flash": {
-      "base_model": "gemini-3-flash",
-      "cache_creation_input_token_cost": 0,
-      "cache_read_input_token_cost": 5e-8,
-      "input_cost_per_token": 5e-7,
-      "mode": "chat",
-      "output_cost_per_token": 0.000003,
-      "provider": "opencode-zen",
-      "source": "https://opencode.ai/docs/zen/"
-    },
-    "opencode-zen/gemini-3.1-pro": {
-      "base_model": "gemini-3.1-pro",
-      "cache_creation_input_token_cost": 0,
-      "cache_read_input_token_cost": 2e-7,
-      "input_cost_per_token": 0.000002,
-      "mode": "chat",
-      "output_cost_per_token": 0.000012,
       "provider": "opencode-zen",
       "source": "https://opencode.ai/docs/zen/"
     },
@@ -136292,6 +137082,16 @@
       "provider": "opencode-zen",
       "source": "https://opencode.ai/docs/zen/"
     },
+    "opencode-zen/gemini-4-neon": {
+      "base_model": "gemini-4-neon",
+      "cache_creation_input_token_cost": 0,
+      "cache_read_input_token_cost": 1.5e-7,
+      "input_cost_per_token": 0.000003,
+      "mode": "chat",
+      "output_cost_per_token": 0.000015,
+      "provider": "opencode-zen",
+      "source": "https://opencode.ai/docs/zen/"
+    },
     "opencode-zen/gemini-decision-1": {
       "base_model": "gemini-decision-1",
       "cache_creation_input_token_cost": 0,
@@ -136302,23 +137102,43 @@
       "provider": "opencode-zen",
       "source": "https://opencode.ai/docs/zen/"
     },
-    "opencode-zen/glm-5": {
-      "base_model": "glm-5",
+    "opencode-zen/gemini-embedding-001": {
+      "base_model": "gemini-embedding-001",
       "cache_creation_input_token_cost": 0,
-      "cache_read_input_token_cost": 2e-7,
-      "input_cost_per_token": 0.000001,
+      "cache_read_input_token_cost": 0,
+      "input_cost_per_token": 1.5e-7,
       "mode": "chat",
-      "output_cost_per_token": 0.0000032,
+      "output_cost_per_token": 0,
+      "provider": "opencode-zen",
+      "source": "https://opencode.ai/docs/zen/"
+    },
+    "opencode-zen/gemini-embedding-2": {
+      "base_model": "gemini-embedding-2",
+      "cache_creation_input_token_cost": 0,
+      "cache_read_input_token_cost": 0,
+      "input_cost_per_token": 2e-7,
+      "mode": "chat",
+      "output_cost_per_token": 0,
+      "provider": "opencode-zen",
+      "source": "https://opencode.ai/docs/zen/"
+    },
+    "opencode-zen/gemini-nano-banana-2.1": {
+      "base_model": "gemini-nano-banana-2.1",
+      "cache_creation_input_token_cost": 0,
+      "cache_read_input_token_cost": 0,
+      "input_cost_per_token": 0.0000015,
+      "mode": "chat",
+      "output_cost_per_token": 0.0000075,
       "provider": "opencode-zen",
       "source": "https://opencode.ai/docs/zen/"
     },
     "opencode-zen/glm-5.3": {
       "base_model": "glm-5.3",
       "cache_creation_input_token_cost": 0,
-      "cache_read_input_token_cost": 2.6e-7,
-      "input_cost_per_token": 0.0000014,
+      "cache_read_input_token_cost": 1.04e-7,
+      "input_cost_per_token": 5.6e-7,
       "mode": "chat",
-      "output_cost_per_token": 0.0000044,
+      "output_cost_per_token": 0.00000176,
       "provider": "opencode-zen",
       "source": "https://opencode.ai/docs/zen/"
     },
@@ -136329,16 +137149,6 @@
       "input_cost_per_token": 1.5e-7,
       "mode": "chat",
       "output_cost_per_token": 5e-7,
-      "provider": "opencode-zen",
-      "source": "https://opencode.ai/docs/zen/"
-    },
-    "opencode-zen/glm-5.3-flash-free": {
-      "base_model": "glm-5.3-flash-free",
-      "cache_creation_input_token_cost": 0,
-      "cache_read_input_token_cost": 0,
-      "input_cost_per_token": 0,
-      "mode": "chat",
-      "output_cost_per_token": 0,
       "provider": "opencode-zen",
       "source": "https://opencode.ai/docs/zen/"
     },
@@ -136788,6 +137598,36 @@
         "top_p": true
       }
     },
+    "opencode-zen/gpt-6.2-astra": {
+      "base_model": "gpt-6.2-astra",
+      "cache_creation_input_token_cost": 0.00001,
+      "cache_read_input_token_cost": 4e-7,
+      "input_cost_per_token": 0.000008,
+      "mode": "chat",
+      "output_cost_per_token": 0.00004,
+      "provider": "opencode-zen",
+      "source": "https://opencode.ai/docs/zen/"
+    },
+    "opencode-zen/gpt-6.2-sol": {
+      "base_model": "gpt-6.2-sol",
+      "cache_creation_input_token_cost": 0.0000025,
+      "cache_read_input_token_cost": 1e-7,
+      "input_cost_per_token": 0.000002,
+      "mode": "chat",
+      "output_cost_per_token": 0.00001,
+      "provider": "opencode-zen",
+      "source": "https://opencode.ai/docs/zen/"
+    },
+    "opencode-zen/gpt-image-2.5-sunburst": {
+      "base_model": "gpt-image-2.5-sunburst",
+      "cache_creation_input_token_cost": 0,
+      "cache_read_input_token_cost": 0.000002,
+      "input_cost_per_token": 0.000008,
+      "mode": "chat",
+      "output_cost_per_token": 0.00003,
+      "provider": "opencode-zen",
+      "source": "https://opencode.ai/docs/zen/"
+    },
     "opencode-zen/grok-4.5": {
       "base_model": "grok-4.5",
       "cache_creation_input_token_cost": 0,
@@ -136828,23 +137668,13 @@
       "provider": "opencode-zen",
       "source": "https://opencode.ai/docs/zen/"
     },
-    "opencode-zen/hy3": {
-      "base_model": "hy3",
+    "opencode-zen/grok-imagine-image-2.0": {
+      "base_model": "grok-imagine-image-2.0",
       "cache_creation_input_token_cost": 0,
-      "cache_read_input_token_cost": 3.5e-8,
-      "input_cost_per_token": 1.4e-7,
+      "cache_read_input_token_cost": 0,
+      "input_cost_per_token": 0,
       "mode": "chat",
-      "output_cost_per_token": 5.8e-7,
-      "provider": "opencode-zen",
-      "source": "https://opencode.ai/docs/zen/"
-    },
-    "opencode-zen/hy4": {
-      "base_model": "hy4",
-      "cache_creation_input_token_cost": 0,
-      "cache_read_input_token_cost": 4.2e-8,
-      "input_cost_per_token": 8.34e-7,
-      "mode": "chat",
-      "output_cost_per_token": 0.000002501,
+      "output_cost_per_token": 0,
       "provider": "opencode-zen",
       "source": "https://opencode.ai/docs/zen/"
     },
@@ -136858,38 +137688,8 @@
       "provider": "opencode-zen",
       "source": "https://opencode.ai/docs/zen/"
     },
-    "opencode-zen/hy4-preview": {
-      "base_model": "hy4-preview",
-      "cache_creation_input_token_cost": 0,
-      "cache_read_input_token_cost": 4.2e-8,
-      "input_cost_per_token": 8.34e-7,
-      "mode": "chat",
-      "output_cost_per_token": 0.000002501,
-      "provider": "opencode-zen",
-      "source": "https://opencode.ai/docs/zen/"
-    },
-    "opencode-zen/iceman-contributor-free": {
-      "base_model": "iceman-contributor-free",
-      "cache_creation_input_token_cost": 0,
-      "cache_read_input_token_cost": 0,
-      "input_cost_per_token": 0,
-      "mode": "chat",
-      "output_cost_per_token": 0,
-      "provider": "opencode-zen",
-      "source": "https://opencode.ai/docs/zen/"
-    },
     "opencode-zen/iceman-free": {
       "base_model": "iceman-free",
-      "cache_creation_input_token_cost": 0,
-      "cache_read_input_token_cost": 0,
-      "input_cost_per_token": 0,
-      "mode": "chat",
-      "output_cost_per_token": 0,
-      "provider": "opencode-zen",
-      "source": "https://opencode.ai/docs/zen/"
-    },
-    "opencode-zen/inkling-2-small-free": {
-      "base_model": "inkling-2-small-free",
       "cache_creation_input_token_cost": 0,
       "cache_read_input_token_cost": 0,
       "input_cost_per_token": 0,
@@ -136919,6 +137719,16 @@
       "provider": "opencode-zen",
       "source": "https://opencode.ai/docs/zen/",
       "supports_decisions": true
+    },
+    "opencode-zen/jev-1.14": {
+      "base_model": "jev-1.14",
+      "cache_creation_input_token_cost": 0,
+      "cache_read_input_token_cost": 0,
+      "input_cost_per_token": 4.2e-8,
+      "mode": "chat",
+      "output_cost_per_token": 0,
+      "provider": "opencode-zen",
+      "source": "https://opencode.ai/docs/zen/"
     },
     "opencode-zen/kimi-k2.5": {
       "base_model": "kimi-k2.5",
@@ -136950,36 +137760,6 @@
       "provider": "opencode-zen",
       "source": "https://opencode.ai/docs/zen/"
     },
-    "opencode-zen/longcat-2.0": {
-      "base_model": "longcat-2.0",
-      "cache_creation_input_token_cost": 0,
-      "cache_read_input_token_cost": 6e-9,
-      "input_cost_per_token": 3e-7,
-      "mode": "chat",
-      "output_cost_per_token": 0.0000012,
-      "provider": "opencode-zen",
-      "source": "https://opencode.ai/docs/zen/"
-    },
-    "opencode-zen/longcat-2.5-free": {
-      "base_model": "longcat-2.5-free",
-      "cache_creation_input_token_cost": 0,
-      "cache_read_input_token_cost": 0,
-      "input_cost_per_token": 0,
-      "mode": "chat",
-      "output_cost_per_token": 0,
-      "provider": "opencode-zen",
-      "source": "https://opencode.ai/docs/zen/"
-    },
-    "opencode-zen/mimo-v2.6-flash": {
-      "base_model": "mimo-v2.6-flash",
-      "cache_creation_input_token_cost": 0,
-      "cache_read_input_token_cost": 2.8e-9,
-      "input_cost_per_token": 1.4e-7,
-      "mode": "chat",
-      "output_cost_per_token": 2.8e-7,
-      "provider": "opencode-zen",
-      "source": "https://opencode.ai/docs/zen/"
-    },
     "opencode-zen/mimo-v2.6-flash-free": {
       "base_model": "mimo-v2.6-flash-free",
       "cache_creation_input_token_cost": 0,
@@ -136990,31 +137770,11 @@
       "provider": "opencode-zen",
       "source": "https://opencode.ai/docs/zen/"
     },
-    "opencode-zen/mimo-v2.6-pro": {
-      "base_model": "mimo-v2.6-pro",
-      "cache_creation_input_token_cost": 0,
-      "cache_read_input_token_cost": 3.625e-9,
-      "input_cost_per_token": 4.35e-7,
-      "mode": "chat",
-      "output_cost_per_token": 8.7e-7,
-      "provider": "opencode-zen",
-      "source": "https://opencode.ai/docs/zen/"
-    },
-    "opencode-zen/minimax-m3.1-flash": {
-      "base_model": "minimax-m3.1-flash",
-      "cache_creation_input_token_cost": 0,
-      "cache_read_input_token_cost": 1.5e-8,
-      "input_cost_per_token": 1.5e-7,
-      "mode": "chat",
-      "output_cost_per_token": 6e-7,
-      "provider": "opencode-zen",
-      "source": "https://opencode.ai/docs/zen/"
-    },
-    "opencode-zen/minimax-m3.1-flash-free": {
-      "base_model": "minimax-m3.1-flash-free",
+    "opencode-zen/mistral-embed": {
+      "base_model": "mistral-embed",
       "cache_creation_input_token_cost": 0,
       "cache_read_input_token_cost": 0,
-      "input_cost_per_token": 0,
+      "input_cost_per_token": 1e-7,
       "mode": "chat",
       "output_cost_per_token": 0,
       "provider": "opencode-zen",
@@ -137050,16 +137810,6 @@
       "provider": "opencode-zen",
       "source": "https://opencode.ai/docs/zen/"
     },
-    "opencode-zen/muse-spark-1.2-contributor": {
-      "base_model": "muse-spark-1.2-contributor",
-      "cache_creation_input_token_cost": 0,
-      "cache_read_input_token_cost": 2e-9,
-      "input_cost_per_token": 1e-7,
-      "mode": "chat",
-      "output_cost_per_token": 2e-7,
-      "provider": "opencode-zen",
-      "source": "https://opencode.ai/docs/zen/"
-    },
     "opencode-zen/muse-spark-1.3": {
       "base_model": "muse-spark-1.3",
       "cache_creation_input_token_cost": 0,
@@ -137070,16 +137820,6 @@
       "provider": "opencode-zen",
       "source": "https://opencode.ai/docs/zen/"
     },
-    "opencode-zen/muse-spark-1.3-contributor": {
-      "base_model": "muse-spark-1.3-contributor",
-      "cache_creation_input_token_cost": 0,
-      "cache_read_input_token_cost": 2e-9,
-      "input_cost_per_token": 1e-7,
-      "mode": "chat",
-      "output_cost_per_token": 2e-7,
-      "provider": "opencode-zen",
-      "source": "https://opencode.ai/docs/zen/"
-    },
     "opencode-zen/muse-wonder-1.0": {
       "base_model": "muse-wonder-1.0",
       "cache_creation_input_token_cost": 0,
@@ -137087,16 +137827,6 @@
       "input_cost_per_token": 0.000004,
       "mode": "chat",
       "output_cost_per_token": 0.00002,
-      "provider": "opencode-zen",
-      "source": "https://opencode.ai/docs/zen/"
-    },
-    "opencode-zen/nemotron-3-ultra-free": {
-      "base_model": "nemotron-3-ultra-free",
-      "cache_creation_input_token_cost": 0,
-      "cache_read_input_token_cost": 0,
-      "input_cost_per_token": 0,
-      "mode": "chat",
-      "output_cost_per_token": 0,
       "provider": "opencode-zen",
       "source": "https://opencode.ai/docs/zen/"
     },
@@ -137115,6 +137845,16 @@
       "cache_creation_input_token_cost": 0,
       "cache_read_input_token_cost": 0,
       "input_cost_per_token": 0,
+      "mode": "chat",
+      "output_cost_per_token": 0,
+      "provider": "opencode-zen",
+      "source": "https://opencode.ai/docs/zen/"
+    },
+    "opencode-zen/qwen3-embedding-8b": {
+      "base_model": "qwen3-embedding-8b",
+      "cache_creation_input_token_cost": 0,
+      "cache_read_input_token_cost": 0,
+      "input_cost_per_token": 1e-8,
       "mode": "chat",
       "output_cost_per_token": 0,
       "provider": "opencode-zen",
@@ -137150,23 +137890,63 @@
       "provider": "opencode-zen",
       "source": "https://opencode.ai/docs/zen/"
     },
-    "opencode-zen/qwen4-max": {
-      "base_model": "qwen4-max",
-      "cache_creation_input_token_cost": 0.000001875,
-      "cache_read_input_token_cost": 7.5e-8,
-      "input_cost_per_token": 0.0000015,
+    "opencode-zen/seaglass-alpha-free": {
+      "base_model": "seaglass-alpha-free",
+      "cache_creation_input_token_cost": 0,
+      "cache_read_input_token_cost": 0,
+      "input_cost_per_token": 0,
       "mode": "chat",
-      "output_cost_per_token": 0.0000045,
+      "output_cost_per_token": 0,
       "provider": "opencode-zen",
       "source": "https://opencode.ai/docs/zen/"
     },
-    "opencode-zen/step-5-preview": {
-      "base_model": "step-5-preview",
+    "opencode-zen/text-embedding-3-large": {
+      "base_model": "text-embedding-3-large",
       "cache_creation_input_token_cost": 0,
-      "cache_read_input_token_cost": 1e-7,
-      "input_cost_per_token": 0.000001,
+      "cache_read_input_token_cost": 0,
+      "input_cost_per_token": 1.3e-7,
       "mode": "chat",
-      "output_cost_per_token": 0.0000027,
+      "output_cost_per_token": 0,
+      "provider": "opencode-zen",
+      "source": "https://opencode.ai/docs/zen/"
+    },
+    "opencode-zen/text-embedding-3-small": {
+      "base_model": "text-embedding-3-small",
+      "cache_creation_input_token_cost": 0,
+      "cache_read_input_token_cost": 0,
+      "input_cost_per_token": 2e-8,
+      "mode": "chat",
+      "output_cost_per_token": 0,
+      "provider": "opencode-zen",
+      "source": "https://opencode.ai/docs/zen/"
+    },
+    "opencode-zen/tidepool-alpha-free": {
+      "base_model": "tidepool-alpha-free",
+      "cache_creation_input_token_cost": 0,
+      "cache_read_input_token_cost": 0,
+      "input_cost_per_token": 0,
+      "mode": "chat",
+      "output_cost_per_token": 0,
+      "provider": "opencode-zen",
+      "source": "https://opencode.ai/docs/zen/"
+    },
+    "opencode-zen/voyage-4": {
+      "base_model": "voyage-4",
+      "cache_creation_input_token_cost": 0,
+      "cache_read_input_token_cost": 0,
+      "input_cost_per_token": 6e-8,
+      "mode": "chat",
+      "output_cost_per_token": 0,
+      "provider": "opencode-zen",
+      "source": "https://opencode.ai/docs/zen/"
+    },
+    "opencode-zen/voyage-code-4": {
+      "base_model": "voyage-code-4",
+      "cache_creation_input_token_cost": 0,
+      "cache_read_input_token_cost": 0,
+      "input_cost_per_token": 1.2e-7,
+      "mode": "chat",
+      "output_cost_per_token": 0,
       "provider": "opencode-zen",
       "source": "https://opencode.ai/docs/zen/"
     },
@@ -137425,6 +138205,16 @@
       "provider": "openrouter",
       "supports_function_calling": true,
       "supports_vision": true
+    },
+    "openrouter/amazon/rerank-v1": {
+      "base_model": "rerank-v1",
+      "input_cost_per_token": 0,
+      "max_input_tokens": 512,
+      "max_output_tokens": 460,
+      "max_tokens": 460,
+      "mode": "chat",
+      "output_cost_per_token": 0,
+      "provider": "openrouter"
     },
     "openrouter/amazon/titan-embed-image-v1": {
       "base_model": "titan-embed-image-v1",
@@ -138224,6 +139014,17 @@
       "supports_decisions": true,
       "supports_vision": true
     },
+    "openrouter/black-forest-labs/flux-3-1-image": {
+      "base_model": "flux-3-1-image",
+      "input_cost_per_token": 0,
+      "max_input_tokens": 46864,
+      "max_output_tokens": 42177,
+      "max_tokens": 42177,
+      "mode": "image_generation",
+      "output_cost_per_token": 0,
+      "provider": "openrouter",
+      "supports_vision": true
+    },
     "openrouter/black-forest-labs/flux-3-image": {
       "base_model": "flux-3-image",
       "input_cost_per_token": 0,
@@ -138690,6 +139491,37 @@
       "provider": "openrouter",
       "supports_vision": true
     },
+    "openrouter/cohere/embed-english-v3.0": {
+      "base_model": "embed-english-v3.0",
+      "input_cost_per_token": 1e-7,
+      "max_input_tokens": 512,
+      "max_output_tokens": 460,
+      "max_tokens": 460,
+      "mode": "embedding",
+      "output_cost_per_token": 0,
+      "provider": "openrouter"
+    },
+    "openrouter/cohere/embed-multilingual-v3.0": {
+      "base_model": "embed-multilingual-v3.0",
+      "input_cost_per_token": 1e-7,
+      "max_input_tokens": 512,
+      "max_output_tokens": 460,
+      "max_tokens": 460,
+      "mode": "embedding",
+      "output_cost_per_token": 0,
+      "provider": "openrouter"
+    },
+    "openrouter/cohere/embed-v4": {
+      "base_model": "embed-v4",
+      "input_cost_per_token": 1.2e-7,
+      "max_input_tokens": 128000,
+      "max_output_tokens": 115200,
+      "max_tokens": 115200,
+      "mode": "embedding",
+      "output_cost_per_token": 0,
+      "provider": "openrouter",
+      "supports_vision": true
+    },
     "openrouter/cohere/rerank-4-fast": {
       "base_model": "rerank-4-fast",
       "input_cost_per_token": 0,
@@ -138892,13 +139724,13 @@
     },
     "openrouter/deepseek/deepseek-v4-flash-0731": {
       "base_model": "deepseek-v4-flash-0731",
-      "cache_read_input_token_cost": 1.25e-7,
-      "input_cost_per_token": 1.3e-7,
+      "cache_read_input_token_cost": 3.5e-8,
+      "input_cost_per_token": 4.58e-8,
       "max_input_tokens": 1048576,
       "max_output_tokens": 943718,
       "max_tokens": 943718,
       "mode": "chat",
-      "output_cost_per_token": 2.3e-7,
+      "output_cost_per_token": 2.7e-7,
       "provider": "openrouter",
       "supports_function_calling": true,
       "supports_prompt_caching": true,
@@ -138942,12 +139774,12 @@
     "openrouter/deepseek/deepseek-v4-pro": {
       "base_model": "deepseek-v4-pro",
       "cache_read_input_token_cost": 2e-7,
-      "input_cost_per_token": 8.88188e-7,
+      "input_cost_per_token": 8.9e-7,
       "max_input_tokens": 1048576,
       "max_output_tokens": 393216,
       "max_tokens": 393216,
       "mode": "chat",
-      "output_cost_per_token": 0.0000015082,
+      "output_cost_per_token": 0.0000015069,
       "provider": "openrouter",
       "source": "https://openrouter.ai/api/v1/models?output_modalities=all",
       "supports_function_calling": true,
@@ -138958,13 +139790,13 @@
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
       "base_model": "deepseek-v4-pro-0813",
-      "cache_read_input_token_cost": 2.74e-7,
-      "input_cost_per_token": 2.75e-7,
+      "cache_read_input_token_cost": 2.9e-7,
+      "input_cost_per_token": 2.891e-7,
       "max_input_tokens": 1048576,
-      "max_output_tokens": 943718,
-      "max_tokens": 943718,
+      "max_output_tokens": 393216,
+      "max_tokens": 393216,
       "mode": "chat",
-      "output_cost_per_token": 0.0000043,
+      "output_cost_per_token": 0.0000044,
       "provider": "openrouter",
       "supports_function_calling": true,
       "supports_prompt_caching": true,
@@ -138975,7 +139807,7 @@
     "openrouter/deepseek/deepseek-v4.1-flash": {
       "base_model": "deepseek-v4.1-flash",
       "cache_read_input_token_cost": 1.8e-8,
-      "input_cost_per_token": 5.1e-8,
+      "input_cost_per_token": 5.05e-8,
       "max_input_tokens": 1048576,
       "max_output_tokens": 943718,
       "max_tokens": 943718,
@@ -140556,13 +141388,13 @@
     },
     "openrouter/inclusionai/ling-3.1-flash": {
       "base_model": "ling-3.1-flash",
-      "cache_read_input_token_cost": 1.5e-8,
-      "input_cost_per_token": 7.5e-8,
+      "cache_read_input_token_cost": 6e-8,
+      "input_cost_per_token": 3e-7,
       "max_input_tokens": 1048576,
       "max_output_tokens": 262144,
       "max_tokens": 262144,
       "mode": "chat",
-      "output_cost_per_token": 2.25e-7,
+      "output_cost_per_token": 9e-7,
       "provider": "openrouter",
       "supports_function_calling": true,
       "supports_prompt_caching": true,
@@ -140965,13 +141797,13 @@
     },
     "openrouter/meta/muse-glimmer-30b": {
       "base_model": "muse-glimmer-30b",
-      "cache_read_input_token_cost": 3e-8,
-      "input_cost_per_token": 2.5e-7,
+      "cache_read_input_token_cost": 4e-8,
+      "input_cost_per_token": 3e-7,
       "max_input_tokens": 131072,
-      "max_output_tokens": 117964,
-      "max_tokens": 117964,
+      "max_output_tokens": 16384,
+      "max_tokens": 16384,
       "mode": "chat",
-      "output_cost_per_token": 0.0000011,
+      "output_cost_per_token": 0.0000012,
       "provider": "openrouter",
       "supports_function_calling": true,
       "supports_prompt_caching": true,
@@ -141224,6 +142056,17 @@
       "provider": "openrouter",
       "supports_audio_input": true
     },
+    "openrouter/microsoft/mai-transcribe-2.5": {
+      "base_model": "mai-transcribe-2.5",
+      "input_cost_per_token": 0.1,
+      "max_input_tokens": 0,
+      "max_output_tokens": 0,
+      "max_tokens": 0,
+      "mode": "chat",
+      "output_cost_per_token": 0,
+      "provider": "openrouter",
+      "supports_audio_input": true
+    },
     "openrouter/microsoft/mai-voice-2": {
       "base_model": "mai-voice-2",
       "input_cost_per_token": 0.000022,
@@ -141426,6 +142269,23 @@
       "max_tokens": 512000,
       "mode": "chat",
       "output_cost_per_token": 8.8e-7,
+      "provider": "openrouter",
+      "supports_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_reasoning": true,
+      "supports_response_schema": true,
+      "supports_tool_choice": true,
+      "supports_vision": true
+    },
+    "openrouter/minimax/minimax-m4": {
+      "base_model": "minimax-m4",
+      "cache_read_input_token_cost": 5e-8,
+      "input_cost_per_token": 8e-7,
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 524288,
+      "max_tokens": 524288,
+      "mode": "chat",
+      "output_cost_per_token": 0.0000031,
       "provider": "openrouter",
       "supports_function_calling": true,
       "supports_prompt_caching": true,
@@ -142401,11 +143261,11 @@
     },
     "openrouter/nvidia/nemotron-3.5-lightning": {
       "base_model": "nemotron-3.5-lightning",
-      "cache_read_input_token_cost": 1e-8,
-      "input_cost_per_token": 5e-8,
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 943718,
-      "max_tokens": 943718,
+      "cache_read_input_token_cost": 3e-8,
+      "input_cost_per_token": 6e-8,
+      "max_input_tokens": 262144,
+      "max_output_tokens": 32768,
+      "max_tokens": 32768,
       "mode": "chat",
       "output_cost_per_token": 1.6e-7,
       "provider": "openrouter",
@@ -145481,6 +146341,21 @@
       "supports_tool_choice": true,
       "supports_vision": true
     },
+    "openrouter/particle-ai/particle-1:free": {
+      "base_model": "particle-1:free",
+      "input_cost_per_token": 0,
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 943718,
+      "max_tokens": 943718,
+      "mode": "chat",
+      "output_cost_per_token": 0,
+      "provider": "openrouter",
+      "supports_function_calling": true,
+      "supports_reasoning": true,
+      "supports_response_schema": true,
+      "supports_tool_choice": true,
+      "supports_vision": true
+    },
     "openrouter/perceptron/perceptron-mk1": {
       "base_model": "perceptron-mk1",
       "input_cost_per_token": 1.5e-7,
@@ -146256,13 +147131,13 @@
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
       "base_model": "qwen3.6-35b-a3b",
-      "cache_read_input_token_cost": 1e-7,
-      "input_cost_per_token": 1.11e-7,
+      "cache_read_input_token_cost": 1.04e-7,
+      "input_cost_per_token": 1.16e-7,
       "max_input_tokens": 262144,
       "max_output_tokens": 65536,
       "max_tokens": 65536,
       "mode": "chat",
-      "output_cost_per_token": 8.33e-7,
+      "output_cost_per_token": 8.67e-7,
       "provider": "openrouter",
       "supports_function_calling": true,
       "supports_prompt_caching": true,
@@ -146542,6 +147417,16 @@
       "supports_tool_choice": true,
       "supports_vision": true
     },
+    "openrouter/recraft/recraft-v2": {
+      "base_model": "recraft-v2",
+      "input_cost_per_token": 0,
+      "max_input_tokens": 65536,
+      "max_output_tokens": 58982,
+      "max_tokens": 58982,
+      "mode": "image_generation",
+      "output_cost_per_token": 0,
+      "provider": "openrouter"
+    },
     "openrouter/recraft/recraft-v3": {
       "base_model": "recraft-v3",
       "input_cost_per_token": 0,
@@ -146742,11 +147627,11 @@
     },
     "openrouter/reflection/beam-1.0-501b-a23b": {
       "base_model": "beam-1.0-501b-a23b",
-      "cache_read_input_token_cost": 5e-8,
-      "input_cost_per_token": 2.5e-7,
+      "cache_read_input_token_cost": 4e-8,
+      "input_cost_per_token": 3e-7,
       "max_input_tokens": 1048576,
-      "max_output_tokens": 131072,
-      "max_tokens": 131072,
+      "max_output_tokens": 943718,
+      "max_tokens": 943718,
       "mode": "chat",
       "output_cost_per_token": 0.000001,
       "provider": "openrouter",
@@ -146855,19 +147740,17 @@
     },
     "openrouter/ricursiveai/ripple-65b-preview": {
       "base_model": "ripple-65b-preview",
-      "cache_read_input_token_cost": 2.5e-8,
-      "input_cost_per_token": 1e-7,
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 131072,
-      "max_tokens": 131072,
+      "cache_read_input_token_cost": 2e-8,
+      "input_cost_per_token": 2e-7,
+      "max_input_tokens": 131072,
+      "max_output_tokens": 117964,
+      "max_tokens": 117964,
       "mode": "chat",
-      "output_cost_per_token": 3e-7,
+      "output_cost_per_token": 6e-7,
       "provider": "openrouter",
-      "supports_function_calling": true,
       "supports_prompt_caching": true,
       "supports_reasoning": true,
-      "supports_response_schema": true,
-      "supports_tool_choice": true
+      "supports_response_schema": true
     },
     "openrouter/runway/aleph-2": {
       "base_model": "aleph-2",
@@ -146946,13 +147829,13 @@
     },
     "openrouter/sakana/sakana-namazu": {
       "base_model": "sakana-namazu",
-      "cache_read_input_token_cost": 1.5e-7,
-      "input_cost_per_token": 9.5e-7,
+      "cache_read_input_token_cost": 3e-7,
+      "input_cost_per_token": 0.0000019,
       "max_input_tokens": 262144,
       "max_output_tokens": 65536,
       "max_tokens": 65536,
       "mode": "chat",
-      "output_cost_per_token": 0.000004,
+      "output_cost_per_token": 0.000006,
       "provider": "openrouter",
       "supports_function_calling": true,
       "supports_pdf_input": true,
@@ -147142,7 +148025,7 @@
     },
     "openrouter/speechify/simba-3.5": {
       "base_model": "simba-3.5",
-      "input_cost_per_token": 0.00001125,
+      "input_cost_per_token": 0.000015,
       "max_input_tokens": 0,
       "max_output_tokens": 0,
       "max_tokens": 0,
@@ -147181,21 +148064,6 @@
       "supports_prompt_caching": true,
       "supports_reasoning": true,
       "supports_response_schema": true,
-      "supports_vision": true
-    },
-    "openrouter/stepfun/step-5-preview": {
-      "base_model": "step-5-preview",
-      "cache_read_input_token_cost": 1e-7,
-      "input_cost_per_token": 0.000001,
-      "max_input_tokens": 262144,
-      "max_output_tokens": 32768,
-      "max_tokens": 32768,
-      "mode": "chat",
-      "output_cost_per_token": 0.0000027,
-      "provider": "openrouter",
-      "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_reasoning": true,
       "supports_tool_choice": true,
       "supports_vision": true
     },
@@ -147471,19 +148339,6 @@
       "supports_tool_choice": true,
       "supports_vision": true
     },
-    "openrouter/tngtech/deepseek-r1t2-chimera": {
-      "base_model": "deepseek-r1t2-chimera",
-      "cache_read_input_token_cost": 2e-8,
-      "input_cost_per_token": 0.000001,
-      "max_input_tokens": 131072,
-      "max_output_tokens": 32768,
-      "max_tokens": 32768,
-      "mode": "chat",
-      "output_cost_per_token": 0.000002625,
-      "provider": "openrouter",
-      "supports_prompt_caching": true,
-      "supports_reasoning": true
-    },
     "openrouter/togethercomputer/tev1-4b-experimental": {
       "base_model": "tev1-4b-experimental",
       "input_cost_per_token": 4.2e-8,
@@ -147570,22 +148425,6 @@
       "max_tokens": 131072,
       "mode": "chat",
       "output_cost_per_token": 4e-8,
-      "provider": "openrouter",
-      "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_reasoning": true,
-      "supports_response_schema": true,
-      "supports_tool_choice": true
-    },
-    "openrouter/upstage/solar-mini4": {
-      "base_model": "solar-mini4",
-      "cache_read_input_token_cost": 5e-9,
-      "input_cost_per_token": 5e-8,
-      "max_input_tokens": 524288,
-      "max_output_tokens": 131072,
-      "max_tokens": 131072,
-      "mode": "chat",
-      "output_cost_per_token": 2e-7,
       "provider": "openrouter",
       "supports_function_calling": true,
       "supports_prompt_caching": true,
@@ -147897,6 +148736,7 @@
       "supports_function_calling": true,
       "supports_prompt_caching": true,
       "supports_reasoning": true,
+      "supports_response_schema": true,
       "supports_tool_choice": true,
       "supports_vision": true
     },
@@ -148389,8 +149229,8 @@
     },
     "openrouter/~deepseek/deepseek-pro-latest": {
       "base_model": "deepseek-pro-latest",
-      "cache_read_input_token_cost": 2.5e-7,
-      "input_cost_per_token": 2.475e-7,
+      "cache_read_input_token_cost": 2.9e-7,
+      "input_cost_per_token": 2.891e-7,
       "max_input_tokens": 1048576,
       "max_output_tokens": 393216,
       "max_tokens": 393216,
@@ -148804,7 +149644,7 @@
     },
     "openrouter/~z-ai/glm-latest": {
       "base_model": "glm-latest",
-      "cache_read_input_token_cost": 1e-7,
+      "cache_read_input_token_cost": 2.2e-7,
       "input_cost_per_token": 0.0000012,
       "max_input_tokens": 1048576,
       "max_output_tokens": 131072,
@@ -149393,10 +150233,10 @@
     },
     "perplexity/google/gemini-4-argon": {
       "base_model": "gemini-4-argon",
-      "cache_read_input_token_cost": 1e-7,
-      "input_cost_per_token": 0.000002,
+      "cache_read_input_token_cost": 2e-7,
+      "input_cost_per_token": 0.000004,
       "mode": "responses",
-      "output_cost_per_token": 0.00001,
+      "output_cost_per_token": 0.00002,
       "provider": "perplexity",
       "source": "https://docs.perplexity.ai/docs/agent-api/models",
       "supports_function_calling": true,
@@ -149404,10 +150244,10 @@
     },
     "perplexity/google/gemini-4-carbon": {
       "base_model": "gemini-4-carbon",
-      "cache_read_input_token_cost": 1e-7,
-      "input_cost_per_token": 0.000002,
+      "cache_read_input_token_cost": 2e-7,
+      "input_cost_per_token": 0.000004,
       "mode": "responses",
-      "output_cost_per_token": 0.00001,
+      "output_cost_per_token": 0.00002,
       "provider": "perplexity",
       "source": "https://docs.perplexity.ai/docs/agent-api/models",
       "supports_function_calling": true,
@@ -159553,6 +160393,22 @@
       "supports_response_schema": true,
       "supports_vision": false
     },
+    "scx-ai/GLM-5.4": {
+      "base_model": "glm-5.4",
+      "cache_read_input_token_cost": 2.6e-7,
+      "input_cost_per_token": 0.0000014,
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 131072,
+      "mode": "chat",
+      "output_cost_per_token": 0.0000044,
+      "provider": "scx-ai",
+      "source": "https://scx.ai/models/glm-5-4",
+      "supports_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_reasoning": true,
+      "supports_tool_choice": true,
+      "supports_vision": true
+    },
     "scx-ai/Kimi-K3": {
       "base_model": "kimi-k3",
       "cache_read_input_token_cost": 2.8e-7,
@@ -159566,7 +160422,6 @@
       "supports_function_calling": true,
       "supports_prompt_caching": true,
       "supports_reasoning": true,
-      "supports_response_schema": true,
       "supports_vision": false
     },
     "scx-ai/Qwen3.8-Max": {
@@ -159582,7 +160437,6 @@
       "supports_function_calling": true,
       "supports_prompt_caching": true,
       "supports_reasoning": true,
-      "supports_response_schema": true,
       "supports_tool_choice": true,
       "supports_vision": true
     },
@@ -163847,7 +164701,8 @@
       "provider": "typesafe",
       "source": "https://docs.typesafe.ai/models",
       "supports_box_questions": true,
-      "supports_decisions": true
+      "supports_decisions": true,
+      "supports_vision": true
     },
     "typesafe/jev-latest": {
       "base_model": "jev-1.13.0",
@@ -167025,18 +167880,18 @@
     },
     "us.openai.gpt-5.6-sol": {
       "base_model": "gpt-5.6-sol",
-      "cache_creation_input_token_cost": 0.0000055,
-      "cache_creation_input_token_cost_above_272k_tokens": 0.000011,
-      "cache_read_input_token_cost": 4.4e-7,
-      "cache_read_input_token_cost_above_272k_tokens": 8.8e-7,
-      "input_cost_per_token": 0.0000044,
-      "input_cost_per_token_above_272k_tokens": 0.0000088,
+      "cache_creation_input_token_cost": 0.000006875,
+      "cache_creation_input_token_cost_above_272k_tokens": 0.00001375,
+      "cache_read_input_token_cost": 5.5e-7,
+      "cache_read_input_token_cost_above_272k_tokens": 0.0000011,
+      "input_cost_per_token": 0.0000055,
+      "input_cost_per_token_above_272k_tokens": 0.000011,
       "max_input_tokens": 922000,
       "max_output_tokens": 131072,
       "max_tokens": 128000,
       "mode": "chat",
-      "output_cost_per_token": 0.000022,
-      "output_cost_per_token_above_272k_tokens": 0.000033,
+      "output_cost_per_token": 0.000033,
+      "output_cost_per_token_above_272k_tokens": 0.0000495,
       "provider": "bedrock",
       "source": "https://aws.amazon.com/bedrock/pricing/",
       "supported_endpoints": [
@@ -167281,11 +168136,12 @@
       "input_cost_per_token_above_272k_tokens": 0.000044,
       "max_input_tokens": 922000,
       "max_output_tokens": 128000,
+      "max_tokens": 128000,
       "mode": "chat",
       "output_cost_per_token": 0.00011,
       "output_cost_per_token_above_272k_tokens": 0.000165,
       "provider": "bedrock",
-      "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-cyber.html",
+      "source": "https://aws.amazon.com/bedrock/pricing/",
       "supported_endpoints": [
         "/v1/chat/completions",
         "/v1/responses"
@@ -167297,14 +168153,50 @@
       "supported_output_modalities": [
         "text"
       ],
+      "supported_regions": [
+        "us-east-1",
+        "us-east-2",
+        "us-west-1",
+        "us-west-2",
+        "ca-central-1",
+        "ca-west-1",
+        "eu-central-1",
+        "eu-central-2",
+        "eu-north-1",
+        "eu-south-1",
+        "eu-south-2",
+        "eu-west-1",
+        "eu-west-2",
+        "eu-west-3",
+        "ap-east-2",
+        "ap-northeast-1",
+        "ap-northeast-2",
+        "ap-northeast-3",
+        "ap-south-1",
+        "ap-south-2",
+        "ap-southeast-1",
+        "ap-southeast-2",
+        "ap-southeast-3",
+        "ap-southeast-4",
+        "ap-southeast-5",
+        "ap-southeast-6",
+        "ap-southeast-7",
+        "il-central-1",
+        "af-south-1",
+        "sa-east-1",
+        "mx-central-1"
+      ],
+      "supports_audio_input": false,
+      "supports_audio_output": false,
       "supports_bedrock_converse_tool_result_images": false,
       "supports_bedrock_runtime_chat_completions_response_format": true,
-      "supports_function_calling": true,
+      "supports_function_calling": false,
       "supports_minimal_reasoning_effort": false,
       "supports_openai_prompt_cache_breakpoint": true,
+      "supports_prompt_caching": true,
       "supports_reasoning": true,
       "supports_sampling_params": false,
-      "supports_tool_choice": true,
+      "supports_tool_choice": false,
       "supports_vision": true,
       "supports_xhigh_reasoning_effort": true
     },
@@ -167714,11 +168606,12 @@
       "input_cost_per_token_above_272k_tokens": 2.2e-7,
       "max_input_tokens": 922000,
       "max_output_tokens": 128000,
+      "max_tokens": 128000,
       "mode": "chat",
       "output_cost_per_token": 5.5e-7,
       "output_cost_per_token_above_272k_tokens": 8.25e-7,
       "provider": "bedrock",
-      "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-6-luna.html",
+      "source": "https://aws.amazon.com/bedrock/pricing/",
       "supported_endpoints": [
         "/v1/chat/completions",
         "/v1/responses"
@@ -167730,13 +168623,50 @@
       "supported_output_modalities": [
         "text"
       ],
+      "supported_regions": [
+        "us-east-1",
+        "us-east-2",
+        "us-west-1",
+        "us-west-2",
+        "ca-central-1",
+        "ca-west-1",
+        "eu-central-1",
+        "eu-central-2",
+        "eu-north-1",
+        "eu-south-1",
+        "eu-south-2",
+        "eu-west-1",
+        "eu-west-2",
+        "eu-west-3",
+        "ap-east-2",
+        "ap-northeast-1",
+        "ap-northeast-2",
+        "ap-northeast-3",
+        "ap-south-1",
+        "ap-south-2",
+        "ap-southeast-1",
+        "ap-southeast-2",
+        "ap-southeast-3",
+        "ap-southeast-4",
+        "ap-southeast-5",
+        "ap-southeast-6",
+        "ap-southeast-7",
+        "il-central-1",
+        "af-south-1",
+        "sa-east-1",
+        "mx-central-1"
+      ],
+      "supports_audio_input": false,
+      "supports_audio_output": false,
       "supports_bedrock_converse_tool_result_images": false,
       "supports_bedrock_runtime_chat_completions_response_format": true,
-      "supports_function_calling": true,
+      "supports_function_calling": false,
       "supports_minimal_reasoning_effort": false,
+      "supports_prompt_caching": true,
       "supports_reasoning": true,
+      "supports_response_schema": true,
       "supports_sampling_params": false,
-      "supports_tool_choice": true,
+      "supports_tool_choice": false,
       "supports_vision": true,
       "supports_xhigh_reasoning_effort": true
     },
@@ -167750,11 +168680,12 @@
       "input_cost_per_token_above_272k_tokens": 0.0000044,
       "max_input_tokens": 922000,
       "max_output_tokens": 128000,
+      "max_tokens": 128000,
       "mode": "chat",
       "output_cost_per_token": 0.000011,
       "output_cost_per_token_above_272k_tokens": 0.0000165,
       "provider": "bedrock",
-      "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-6-sol.html",
+      "source": "https://aws.amazon.com/bedrock/pricing/",
       "supported_endpoints": [
         "/v1/chat/completions",
         "/v1/responses"
@@ -167766,13 +168697,50 @@
       "supported_output_modalities": [
         "text"
       ],
+      "supported_regions": [
+        "us-east-1",
+        "us-east-2",
+        "us-west-1",
+        "us-west-2",
+        "ca-central-1",
+        "ca-west-1",
+        "eu-central-1",
+        "eu-central-2",
+        "eu-north-1",
+        "eu-south-1",
+        "eu-south-2",
+        "eu-west-1",
+        "eu-west-2",
+        "eu-west-3",
+        "ap-east-2",
+        "ap-northeast-1",
+        "ap-northeast-2",
+        "ap-northeast-3",
+        "ap-south-1",
+        "ap-south-2",
+        "ap-southeast-1",
+        "ap-southeast-2",
+        "ap-southeast-3",
+        "ap-southeast-4",
+        "ap-southeast-5",
+        "ap-southeast-6",
+        "ap-southeast-7",
+        "il-central-1",
+        "af-south-1",
+        "sa-east-1",
+        "mx-central-1"
+      ],
+      "supports_audio_input": false,
+      "supports_audio_output": false,
       "supports_bedrock_converse_tool_result_images": false,
       "supports_bedrock_runtime_chat_completions_response_format": true,
-      "supports_function_calling": true,
+      "supports_function_calling": false,
       "supports_minimal_reasoning_effort": false,
+      "supports_prompt_caching": true,
       "supports_reasoning": true,
+      "supports_response_schema": true,
       "supports_sampling_params": false,
-      "supports_tool_choice": true,
+      "supports_tool_choice": false,
       "supports_vision": true,
       "supports_xhigh_reasoning_effort": true
     },
@@ -171373,7 +172341,7 @@
       "cache_read_input_token_cost": 6e-9,
       "input_cost_per_token": 3e-7,
       "max_input_tokens": 1048576,
-      "max_output_tokens": 1048576,
+      "max_output_tokens": 393216,
       "mode": "chat",
       "output_cost_per_token": 0.0000012,
       "provider": "vertex_ai",
@@ -171394,7 +172362,7 @@
       "cache_read_input_token_cost": 3e-8,
       "input_cost_per_token": 3e-7,
       "max_input_tokens": 1048576,
-      "max_output_tokens": 1048576,
+      "max_output_tokens": 393216,
       "mode": "chat",
       "output_cost_per_token": 0.0000012,
       "provider": "vertex_ai",
@@ -176216,22 +177184,6 @@
       "supports_system_messages": true,
       "supports_vision": true
     },
-    "wafer/MiniMax-M3.1-Flash": {
-      "base_model": "minimax-m3.1-flash",
-      "cache_read_input_token_cost": 2e-8,
-      "input_cost_per_token": 1.5e-7,
-      "max_input_tokens": 1048576,
-      "max_tokens": 1048576,
-      "mode": "chat",
-      "output_cost_per_token": 6e-7,
-      "provider": "wafer",
-      "source": "https://pass.wafer.ai/v1/models",
-      "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_reasoning": true,
-      "supports_response_schema": true,
-      "supports_vision": true
-    },
     "wafer/Qwen3.5-397B-A17B": {
       "base_model": "Qwen3.5-397B-A17B",
       "input_cost_per_token": 0,
@@ -180513,6 +181465,281 @@
       "supports_response_schema": true,
       "supports_tool_choice": true,
       "supports_vision": true
+    },
+    "zoom_ai/add-on/diarization": {
+      "base_model": "add-on/diarization",
+      "input_cost_per_second": 0.00001333,
+      "metadata": {
+        "calculation": "$0.0008/60 seconds = $0.00001333 per second",
+        "note": "Diarization add-on, billed on top of the Scribe model's own rate",
+        "original_pricing_per_minute": 0.0008
+      },
+      "mode": "audio_transcription",
+      "output_cost_per_second": 0,
+      "provider": "zoom_ai",
+      "source": "https://www.zoom.ai/pricing",
+      "supported_endpoints": [
+        "/v1/audio/transcriptions"
+      ]
+    },
+    "zoom_ai/add-on/language_detection": {
+      "base_model": "add-on/language-detection",
+      "input_cost_per_second": 0.00001333,
+      "metadata": {
+        "calculation": "$0.0008/60 seconds = $0.00001333 per second",
+        "note": "Language Detection add-on, billed on top of the Scribe model's own rate",
+        "original_pricing_per_minute": 0.0008
+      },
+      "mode": "audio_transcription",
+      "output_cost_per_second": 0,
+      "provider": "zoom_ai",
+      "source": "https://www.zoom.ai/pricing",
+      "supported_endpoints": [
+        "/v1/audio/transcriptions"
+      ]
+    },
+    "zoom_ai/add-on/text_polishing": {
+      "base_model": "add-on/text-polishing",
+      "input_cost_per_second": 0.00002833,
+      "metadata": {
+        "calculation": "$0.0017/60 seconds = $0.00002833 per second",
+        "note": "Text Polishing add-on, billed on top of the Scribe model's own rate",
+        "original_pricing_per_minute": 0.0017
+      },
+      "mode": "audio_transcription",
+      "output_cost_per_second": 0,
+      "provider": "zoom_ai",
+      "source": "https://www.zoom.ai/pricing",
+      "supported_endpoints": [
+        "/v1/audio/transcriptions"
+      ]
+    },
+    "zoom_ai/auto": {
+      "base_model": "auto",
+      "input_cost_per_second": 0.000055,
+      "metadata": {
+        "calculation": "$0.0033/60 seconds = $0.00005500 per second",
+        "note": "zoom.ai/pricing has no auto rate. Used only when the model Scribe picked has no row of its own, at the Fast rate since Scribe's automatic selection picks a standard model and the multilingual and whisper models have rows",
+        "original_pricing_per_minute": 0.0033,
+        "pricing_tier": "Scribe API Fast"
+      },
+      "mode": "audio_transcription",
+      "output_cost_per_second": 0,
+      "provider": "zoom_ai",
+      "source": "https://www.zoom.ai/pricing",
+      "supported_endpoints": [
+        "/v1/audio/transcriptions"
+      ]
+    },
+    "zoom_ai/whisper": {
+      "base_model": "whisper",
+      "input_cost_per_second": 0.00009667,
+      "metadata": {
+        "calculation": "$0.0058/60 seconds = $0.00009667 per second",
+        "note": "zoom.ai/pricing has no Whisper line, so this assumes the Multilingual tier Whisper's languages fall under. Scribe does not auto-detect for Whisper, so pass language",
+        "original_pricing_per_minute": 0.0058,
+        "pricing_tier": "Scribe API Pro High-Accuracy / Multilingual Fast"
+      },
+      "mode": "audio_transcription",
+      "output_cost_per_second": 0,
+      "provider": "zoom_ai",
+      "source": "https://www.zoom.ai/pricing",
+      "supported_endpoints": [
+        "/v1/audio/transcriptions"
+      ]
+    },
+    "zoom_ai/zoom-scribe-ar": {
+      "base_model": "zoom-scribe-ar",
+      "input_cost_per_second": 0.000055,
+      "metadata": {
+        "calculation": "$0.0033/60 seconds = $0.00005500 per second",
+        "original_pricing_per_minute": 0.0033,
+        "pricing_tier": "Scribe API Fast"
+      },
+      "mode": "audio_transcription",
+      "output_cost_per_second": 0,
+      "provider": "zoom_ai",
+      "source": "https://www.zoom.ai/pricing",
+      "supported_endpoints": [
+        "/v1/audio/transcriptions"
+      ]
+    },
+    "zoom_ai/zoom-scribe-de": {
+      "base_model": "zoom-scribe-de",
+      "input_cost_per_second": 0.000055,
+      "metadata": {
+        "calculation": "$0.0033/60 seconds = $0.00005500 per second",
+        "original_pricing_per_minute": 0.0033,
+        "pricing_tier": "Scribe API Fast"
+      },
+      "mode": "audio_transcription",
+      "output_cost_per_second": 0,
+      "provider": "zoom_ai",
+      "source": "https://www.zoom.ai/pricing",
+      "supported_endpoints": [
+        "/v1/audio/transcriptions"
+      ]
+    },
+    "zoom_ai/zoom-scribe-en": {
+      "base_model": "zoom-scribe-en",
+      "input_cost_per_second": 0.000055,
+      "metadata": {
+        "calculation": "$0.0033/60 seconds = $0.00005500 per second",
+        "original_pricing_per_minute": 0.0033,
+        "pricing_tier": "Scribe API Fast"
+      },
+      "mode": "audio_transcription",
+      "output_cost_per_second": 0,
+      "provider": "zoom_ai",
+      "source": "https://www.zoom.ai/pricing",
+      "supported_endpoints": [
+        "/v1/audio/transcriptions"
+      ]
+    },
+    "zoom_ai/zoom-scribe-en-pro": {
+      "base_model": "zoom-scribe-en-pro",
+      "input_cost_per_second": 0.00009667,
+      "metadata": {
+        "calculation": "$0.0058/60 seconds = $0.00009667 per second",
+        "original_pricing_per_minute": 0.0058,
+        "pricing_tier": "Scribe API Pro High-Accuracy / Multilingual Fast"
+      },
+      "mode": "audio_transcription",
+      "output_cost_per_second": 0,
+      "provider": "zoom_ai",
+      "source": "https://www.zoom.ai/pricing",
+      "supported_endpoints": [
+        "/v1/audio/transcriptions"
+      ]
+    },
+    "zoom_ai/zoom-scribe-es": {
+      "base_model": "zoom-scribe-es",
+      "input_cost_per_second": 0.000055,
+      "metadata": {
+        "calculation": "$0.0033/60 seconds = $0.00005500 per second",
+        "original_pricing_per_minute": 0.0033,
+        "pricing_tier": "Scribe API Fast"
+      },
+      "mode": "audio_transcription",
+      "output_cost_per_second": 0,
+      "provider": "zoom_ai",
+      "source": "https://www.zoom.ai/pricing",
+      "supported_endpoints": [
+        "/v1/audio/transcriptions"
+      ]
+    },
+    "zoom_ai/zoom-scribe-fr": {
+      "base_model": "zoom-scribe-fr",
+      "input_cost_per_second": 0.000055,
+      "metadata": {
+        "calculation": "$0.0033/60 seconds = $0.00005500 per second",
+        "original_pricing_per_minute": 0.0033,
+        "pricing_tier": "Scribe API Fast"
+      },
+      "mode": "audio_transcription",
+      "output_cost_per_second": 0,
+      "provider": "zoom_ai",
+      "source": "https://www.zoom.ai/pricing",
+      "supported_endpoints": [
+        "/v1/audio/transcriptions"
+      ]
+    },
+    "zoom_ai/zoom-scribe-it": {
+      "base_model": "zoom-scribe-it",
+      "input_cost_per_second": 0.000055,
+      "metadata": {
+        "calculation": "$0.0033/60 seconds = $0.00005500 per second",
+        "original_pricing_per_minute": 0.0033,
+        "pricing_tier": "Scribe API Fast"
+      },
+      "mode": "audio_transcription",
+      "output_cost_per_second": 0,
+      "provider": "zoom_ai",
+      "source": "https://www.zoom.ai/pricing",
+      "supported_endpoints": [
+        "/v1/audio/transcriptions"
+      ]
+    },
+    "zoom_ai/zoom-scribe-ja": {
+      "base_model": "zoom-scribe-ja",
+      "input_cost_per_second": 0.000055,
+      "metadata": {
+        "calculation": "$0.0033/60 seconds = $0.00005500 per second",
+        "original_pricing_per_minute": 0.0033,
+        "pricing_tier": "Scribe API Fast"
+      },
+      "mode": "audio_transcription",
+      "output_cost_per_second": 0,
+      "provider": "zoom_ai",
+      "source": "https://www.zoom.ai/pricing",
+      "supported_endpoints": [
+        "/v1/audio/transcriptions"
+      ]
+    },
+    "zoom_ai/zoom-scribe-ko": {
+      "base_model": "zoom-scribe-ko",
+      "input_cost_per_second": 0.000055,
+      "metadata": {
+        "calculation": "$0.0033/60 seconds = $0.00005500 per second",
+        "original_pricing_per_minute": 0.0033,
+        "pricing_tier": "Scribe API Fast"
+      },
+      "mode": "audio_transcription",
+      "output_cost_per_second": 0,
+      "provider": "zoom_ai",
+      "source": "https://www.zoom.ai/pricing",
+      "supported_endpoints": [
+        "/v1/audio/transcriptions"
+      ]
+    },
+    "zoom_ai/zoom-scribe-multilingual": {
+      "base_model": "zoom-scribe-multilingual",
+      "input_cost_per_second": 0.00009667,
+      "metadata": {
+        "calculation": "$0.0058/60 seconds = $0.00009667 per second",
+        "original_pricing_per_minute": 0.0058,
+        "pricing_tier": "Scribe API Pro High-Accuracy / Multilingual Fast"
+      },
+      "mode": "audio_transcription",
+      "output_cost_per_second": 0,
+      "provider": "zoom_ai",
+      "source": "https://www.zoom.ai/pricing",
+      "supported_endpoints": [
+        "/v1/audio/transcriptions"
+      ],
+      "supports_continuous_language_detection": true
+    },
+    "zoom_ai/zoom-scribe-pt": {
+      "base_model": "zoom-scribe-pt",
+      "input_cost_per_second": 0.000055,
+      "metadata": {
+        "calculation": "$0.0033/60 seconds = $0.00005500 per second",
+        "original_pricing_per_minute": 0.0033,
+        "pricing_tier": "Scribe API Fast"
+      },
+      "mode": "audio_transcription",
+      "output_cost_per_second": 0,
+      "provider": "zoom_ai",
+      "source": "https://www.zoom.ai/pricing",
+      "supported_endpoints": [
+        "/v1/audio/transcriptions"
+      ]
+    },
+    "zoom_ai/zoom-scribe-zh": {
+      "base_model": "zoom-scribe-zh",
+      "input_cost_per_second": 0.000055,
+      "metadata": {
+        "calculation": "$0.0033/60 seconds = $0.00005500 per second",
+        "original_pricing_per_minute": 0.0033,
+        "pricing_tier": "Scribe API Fast"
+      },
+      "mode": "audio_transcription",
+      "output_cost_per_second": 0,
+      "provider": "zoom_ai",
+      "source": "https://www.zoom.ai/pricing",
+      "supported_endpoints": [
+        "/v1/audio/transcriptions"
+      ]
     }
   }
 }
